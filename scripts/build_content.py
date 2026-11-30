@@ -503,7 +503,7 @@ Możesz też podać wybranemu modelowi link do pełnej wersji tekstowej albo Mar
 
 ## O autorze wydania cyfrowego
 
-**Autor: phm. Jan Piotrowski HR**
+**Autor: hm. Jan Piotrowski HR**
 
 Jestem doktorantem na Politechnice Warszawskiej w dziedzinie sztucznej inteligencji. Na [Azymucie](https://azymut.zhr.pl/author/janpiotrowski/) piszę o tym, jak działać ze światem cyfrowym w swojej pracy harcerskiej.
 
