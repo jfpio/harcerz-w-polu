@@ -473,7 +473,7 @@ Zobacz też [„Próby wodzów” w wersji cyfrowej](https://jfpio.github.io/pro
 
 ## Użycie z modelami językowymi
 
-Możesz skorzystać z [gema „Harcerz w polu” w Google Gemini](https://gemini.google.com/gem/1hREsNgnceaNB66RNaOOoq9UqKBnK02JD?usp=sharing).
+Możesz skorzystać z [gema „Harcerz w polu” w Google Gemini](https://gemini.google.com/gem/1OAK152foLtfPi1Y1w1_3Go5gfrM-575U?usp=sharing).
 
 > **Asystent AI ma się skupiać na pomocy w wyszukaniu odpowiednich gier, eksploracji oraz do zadawania pytań, których często zapominamy przy projektowaniu gier. Pamiętaj jednak, że odpowiedzialność wychowawcza i dobieranie form do obranych przez Ciebie celów spoczywają jedynie na Twoich barkach.**
 
@@ -516,17 +516,21 @@ Skan pobrano z [Polony / Biblioteki Narodowej]({POLONA_URL}). Rekord Polony ozna
     write_document(DOCS / "index.mdx", frontmatter, body)
 
 
-def strip_frontmatter(markdown: str) -> str:
-    if markdown.startswith("---\n"):
-        _, _, rest = markdown.partition("\n---\n")
-        return rest.strip()
-    return markdown.strip()
+def export_body(path: Path) -> str:
+    markdown = path.read_text(encoding="utf-8")
+    _, _, body = markdown.partition("\n---\n")
+    body = body.strip()
+    if body.startswith("> **Transkrypcja OCR — wersja beta.**"):
+        _, _, body = body.partition("\n\n")
+    content, separator, _ = body.rpartition("\n\n---\n\n*Źródło skanu:")
+    return (content if separator else body).strip()
 
 
 def plain_text(markdown: str) -> str:
     text = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", markdown)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = re.sub(r"^>\s?", "", text, flags=re.M)
+    text = re.sub(r"^#{1,6}[ \t]+", "", text, flags=re.M)
     text = re.sub(r"[*_`#]", "", text)
     text = re.sub(r"<[^>]+>", "", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -540,7 +544,6 @@ def write_llm_exports(game_index: list[dict[str, Any]]) -> None:
         DOCS / "wprowadzenie" / "03-znaczenie-gier-terenowych.md",
         DOCS / "wprowadzenie" / "04-wskazowki-metodyczne.md",
     ]
-    ordered_docs.extend(DOCS / f"{game['route']}.md" for game in game_index)
 
     sections = [
         "# Harcerz w polu. Zabawy i gry terenowe",
@@ -549,13 +552,23 @@ def write_llm_exports(game_index: list[dict[str, Any]]) -> None:
         f"Źródło skanu: Polona / Biblioteka Narodowa, {POLONA_URL}.",
         "Prawa: rekord Polony oznacza obiekt jako „Domena publiczna”.",
         "Status transkrypcji: OCR beta, bez modernizacji języka i pisowni.",
+        f"Wydanie cyfrowe: {PUBLIC_SITE}/",
         "",
     ]
     for path in ordered_docs:
-        if not path.exists():
-            raise RuntimeError(f"Missing generated document for LLM export: {path}")
-        sections.append(strip_frontmatter(path.read_text(encoding="utf-8")))
+        sections.append(export_body(path))
         sections.append("")
+
+    for game in game_index:
+        route = game["route"]
+        sections.extend([
+            f"## {game['number']}. {game['title']}",
+            "",
+            f"Strona gry: {PUBLIC_SITE}/{route}/",
+            "",
+            export_body(DOCS / f"{route}.md"),
+            "",
+        ])
 
     full_markdown = "\n".join(sections).strip() + "\n"
     book_dir = PUBLIC / "book"

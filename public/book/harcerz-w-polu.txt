@@ -4,10 +4,9 @@ Zygmunt Wyrobek, wydanie piąte, Kraków 1946.
 Źródło skanu: Polona / Biblioteka Narodowa, https://polona.pl/item-view/0782bd3a-4d20-41be-86f8-bcdfc65555c5?page=0.
 Prawa: rekord Polony oznacza obiekt jako „Domena publiczna”.
 Status transkrypcji: OCR beta, bez modernizacji języka i pisowni.
+Wydanie cyfrowe: https://jfpio.github.io/harcerz-w-polu/
 
-Transkrypcja OCR — wersja beta. Zachowano historyczną pisownię wydania.
-
- PRZEDMOWA DO I WYDANIA
+PRZEDMOWA DO I WYDANIA
 
 Z kilkoletniej obserwacji pracy harcerzy w polu nabrałem przekonania, że obracają się oni w nadzwyczaj ciasnym kółku jednych i tych samych ćwiczeń, które z czasem powszednieją i tracą dla nich urok. Dobrej woli nie brak, lecz brak młodym zastępowym czy drużynowym pomysłowości w układaniu ćwiczeń w terenie, nie wiedzą, co robić i jak ćwiczenie czy zabawę zorganizować. Wprawdzie istnieje w tym dziale drobna praca dra Mojmira pt. «Ćwiczenia i zabawy skautowe», oparta na przykładach angielskich, lecz ta, podobnie, jak wzór, obejmuje ćwiczenia i zabawy po większej części dla najmłodszej braci harcerskiej, łącząc je z zabawami w izbie i zabawami ruchowymi, a na dzisiaj już nie wystarcza. Więc też chęć uzupełnienia tego braku, chęć przyjścia z pomocą młodym kierownikom, oszczędzenia im niepotrzebnej a często i niebardzo owocnej pracy i dania podstawy do budowania dalej według własnej fantazji i pomysłowości — były powodem napisania tej książki.
 
@@ -21,7 +20,7 @@ W Krakowie, w marcu 1926.
 
 Zygmunt Wyrobek.
 
- PRZEDMOWA DO II WYDANIA
+PRZEDMOWA DO II WYDANIA
 
 W drugim wydaniu pewnym uzupełnieniom uległa tylko część ogólna; szczegółowa pozostała bez zmiany, praktyka bowiem wykazała, że zasób ćwiczeń i ich forma odpowiadają zupełnie potrzebie, czego dowodem jest również rozejście się pierwszego nakładu.
 
@@ -29,7 +28,7 @@ W Krakowie, w maju 1932 r.
 
 Autor.
 
- Z PRZEDMOWY DO III WYDANIA
+Z PRZEDMOWY DO III WYDANIA
 
 W tym wydaniu uległ znacznemu rozszerzeniu dział: «Orientowanie się w terenie» — przybyło też w nim kilkanaście rysunków. Mianowicie ze sposobów korzystania z kompasu i mapy w terenie podałem te najważniejsze wiadomości, które znajdują zastosowanie w następnych ćwiczeniach.
 
@@ -39,7 +38,7 @@ W Krakowie, w styczniu 1935 r.
 
 Autor.
 
- PRZEDMOWA DO IV WYDANIA
+PRZEDMOWA DO IV WYDANIA
 
 W ostatnich czasach pojawiły się głosy, lekceważące znaczenie zabaw i gier terenowych a propagujące li tylko wyrabianie techniki polowej dla pewnych specjalnych celów. Głosy te uważam za objaw niezrozumienia zadań harcerstwa i jego metod wychowawczych. Należy wyraźnie podkreślić, że stosowanie gier terenowych — jakkolwiek stanowią one tylko jeden z odcinków pracy harcerskiej — jest przede wszystkim metodą wychowawczą a technika harcerska, kryjąca w sobie bezsprzecznie dużo wartości, jest tylko pomocą do realizowania właściwych zadań harcerstwa, nie jest więc i nie może być naczelnym zadaniem. Inna rzecz, że te na pozór niewinne i niefrasobliwe gry wyrabiają to, co każdemu w terenie się przyda, czy jako turyście, czy jako żołnierzowi i że właśnie te, które nie mają bezpośrednio praktycznego zastosowania, najlepiej chłopca wyrabiają i to najwłaściwszą, bo do jego psychiki dostosowaną drogą — lecz nie jest to, jak zaznaczyłem, wyłącznym i zasadniczym zadaniem harcerstwa. Takie ujmowanie rzeczy byłoby wypaczeniem jego przewodniej myśli. Jeden to z celów, ale nie cel wyłączny. Gier terenowych nie można zatem ujmować i oceniać tylko pod kątem ich użyteczności uważając te, które jej nie mają, za rzecz malowartościową.
 
@@ -63,13 +62,7 @@ W Krakowie, we wrześniu 1937.
 
 Autor.
 
----
-
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 11–16.
-
-Transkrypcja OCR — wersja beta. Zachowano historyczną pisownię wydania.
-
- OD WYDAWNICTWA
+OD WYDAWNICTWA
 
 Oddając w ręce Czytelnika V wydanie Z. Wyrobka «Harcerz w polu», Wydawnictwo Zakładu Narodowego im. Ossolińskich spełnia tym życzenie szerokich rzesz harcerzy, którym ten cenny podręcznik ma służyć. Wartość pedagogiczna książki i jej znaczenie dla praktyki życia harcerskiego usprawiedliwiają całkowicie jej ukazanie się na półkach księgarskich. Tym chętniej więc Wydawnictwo podjęło inicjatywę Składnicy Harcerskiej w Krakowie, inspirującej to nowe wydanie.
 
@@ -81,13 +74,7 @@ Kraków, maj 1946.
 
 img-3.jpeg
 
----
-
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 17–18.
-
-Transkrypcja OCR — wersja beta. Zachowano historyczną pisownię wydania.
-
- ZNACZENIE GIER TERENOWYCH
+ZNACZENIE GIER TERENOWYCH
 
 Ideologię harcerstwa tylekroć razy omawiano i jest ona obecnie na tyle znana, że zbyteczne raz jeszcze określać istotę i cele harcerstwa, wyliczając środki, jakich ten wspaniały system wychowania ima się dla realizowania swych postulatów, i podkreślać oryginalność i niezawodność metody w postępowaniu. W książce tej, obejmującej zespół zabaw i ćwiczeń w terenie, określimy jedynie, jaką rolę między środkami wychowawczymi harcerstwa pełnią te właśnie ćwiczenia, a przede wszystkim, czy i w jakim zakresie są czynnikiem etyczno-wychowawczym, a więc o ile wpływają na wyrobienie charakteru młodzieży.
 
@@ -123,15 +110,9 @@ A teraz sprawa druga. Harcerstwo zszeregowuje młodzież na wzór wojskowy w cel
 
 W systemie wychowawczym, jakim jest harcerstwo, łączącym w sobie stronę fizyczną ze stroną moralną wychowania, mądre metody przymusu moralnego w zdrowym środowisku, ujęcie młodzieży w karne szeregi, «praktykowanie» i współdziałanie wychowanków w wychowywaniu — w czym, jak podnieśliśmy, właśnie niewinne zabawy i gry polowe pierwszorzędną graję rolę — pozwalają wyrobić w młodzieży te cechy charakteru, jakie zdobić powinny człowieka, zarówno obywatela, jak i żołnierza. Taka młodzież potrafi w przyszłości rozwiązać te wielkie i trudne zadania, przed którymi stoi Polska.
 
----
+WSKAZÓWKI METODYCZNE
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 19–27.
-
-Transkrypcja OCR — wersja beta. Zachowano historyczną pisownię wydania.
-
- WSKAZÓWKI METODYCZNE
-
- Przygotowanie wycieczki
+Przygotowanie wycieczki
 
 Dobre ułożenie programu wycieczki jest rzeczą pierwszorzędnej wagi, przede wszystkim ze względów zdrowotnych. Wycieczka ma niejako pomnażać zdrowie harcerzy, a nie rujnować je, a zwykle grzechy przeciw higienie płyną z wadliwie ułożonego programu lub braku programu w ogóle. Najczęściej popełniane błędy, to: 1. zbyt daleka wycieczka, 2. zbyt wielkie objęczenie harcerzy lub nierównomierne rozłożenie go między wszystkich, 3. brak odpoczynków podczas marszu lub po przyjściu na miejsce albo odpoczynki zbyt krótkie i źle rozłożone, 4. zbyt wyczerpujące ćwiczenia i niebranie w rachubę tego, że harcerzy czeka jeszcze marsz powrotny, 5. nieustosunkowanie ćwiczeń więcej wyczerpujących do lżejszych i odpoczynkowych tak, ażeby wysiłek stopniowo się wzmagał, a potem zwolna opadał.
 
@@ -141,7 +122,7 @@ Lecz ponieważ harcerze wyruszają często w teren pod komendą swego kolegi-zas
 
 Przed wycieczką kierownik jej musi się jeszcze upewnić, że potrzebne przybory (apteczka, chorągiewki, mapy, busole, gwizdki itp.) są w dostatecznej liczbie, musi się postarać o odznaki partyjne i bojowe (p. niżej), o ile te będą potrzebne itp. tak, ażeby na miejscu niczego nie brakło. Lepiej zaniechać danego ćwiczenia, niż rozpoczynać je bez potrzebnego pomocniczego aparatu. Partaczenie zabija zabawę i ćwiczenie.
 
- Teren
+Teren
 
 Do zabaw i ćwiczeń polowych nadaje się najlepiej teren nierówny (wzgórza, wądoły itp.), miejscami nieprzejrzysty, pokryty tu i ówdzie partiami lasu, krzakami, zabudowaniami itp. Taki jedynie teren umożliwia podchodzenie w ukryciu i zaskoczenie nieprzyjaciela, co stanowi cechę większości ćwiczeń polowych.
 
@@ -157,7 +138,7 @@ O jednej sprawie nie można przy tym zapominać. Oto mogą w terenie znajdować 
 
 Obowiązkiem harcerza jest szanować kultury rolne i leśne, rzeczą kierownika wymagać tego od harcerzy. Ci powinni wiedzieć, że nie wolno chodzić po roli zasianej lub zasadzonej, że nawet po ściernisku można chodzić tylko wtedy, gdy nie jest pokryte koniczną a po łąkach dopiero po drugim sianokosie, który wypada z końcem sierpnia lub w pierwszej połowie września. W lesie należy szanować szkółki i zalesienie. Nie wolno chodzić po torze kolejowym ani przekraczać toru, chyba na przejściach.
 
- Sygnały — czas — pora
+Sygnały — czas — pora
 
 Ćwiczenie może trwać pół godziny, może trwać i kilka godzin. Raz oczekuje się ostatecznego rozwiązania, innym razem oznacza się z góry czas trwania ćwiczenia. Zależy to od jego charakteru i ten moment w niżej podanych ćwiczeniach uwzględniono. W każdym razie należy zawsze przed rozpoczęciem podać wszystkim uczestnikom miejsce zbiórki po ćwiczeniu (wybitny, łatwy do odnalezienia punkt w najbliższej okolicy). Jeżeli zbiórka nie ma tam nastąpić, należy podać taki wybitny punkt dla ew. zbłąkanych. Ponadto podaje się sygnał dla ewentualnej wcześniejszej zbiórki. Może bowiem w trakcie ćwiczenia zajść wypadek, który nakazuje przerwać je, czy to będzie jakiś wypadek nieszczęśliwy, czy nadciągająca burza itp. Sygnał ten daje kierownik oczywiście i wtedy, kiedy ćwiczenie skończyło się przed oznaczonym czasem.
 
@@ -175,7 +156,7 @@ Początkujący harcerz odczuwa dziwny lęk, gdy się go samego pozostawi w ciemn
 
 Przy ćwiczeniach wieczornych należy stosować pewne ostrożności. I tak nie robi się ich w zupełnej ciemności, tylko w pogodny, suchy, księżycowy lub gwiaździsty wieczór, wybiera się teren, w którym nie ma obawy o nieszczęśliwy wypadek, unika bliskości wody itp.
 
- Odznaki
+Odznaki
 
 Niektóre ćwiczenia wymagają odznak dla odróżnienia przyjaciela od nieprzyjaciela. Nie zawsze to potrzebne, często wystarcza sama «odznaka bojowa» (p. niżej), nieraz i ona jest zbyteczna. Odznaką będzie barwna opaska szerokości kilku centymetrów na ramieniu, nie na kapeluszu, gdyż to utrudnia krycie się w terenie. Jeżeli daje się opaski, to obu partiom i takich barw, żeby z pewnego oddalenia jednakowo były widzialne. Odznaka dana tylko jednej stronie stwarza dla niej trudniejsze warunki gry.
 
@@ -183,7 +164,7 @@ Są zabawy i ćwiczenia, które mogą prowadzić do nieporozumień, kto właści
 
 Czy są odznaki, czy ich nie ma, potrzebne są prawie przy każdym ćwiczeniu z przeciwnikiem t. zw. odznaki bojowe. Jest to barwna, jak najtańsza włóczka czy bawełna, zawiązana dość luźno około lewego ramienia (może stanowić równocześnie i odznakę partii). Taką włóczkę można łatwo zerwać i znowu użyć przy następnym ćwiczeniu. Zerwanie włóczki równa się wzięciu do niewoli lub «zabiciu» przeciwnika, który od tej chwili nie może brać udziału w dalszym ćwiczeniu: zdejmuje opaskę i udaje się na wyznaczone miejsce zbiórki. Jest to najlepszy sposób uniknięcia szarpaniny, brania przemocą do niewoli itp. niepożądanych starć między przeciwnikami. Zrywanie włóczki nie zawsze można stosować (np. przy spotkaniu całych zastępów), szczegóły podane są w ćwiczeniach. W każdym razie nigdy nie wolno zrywać odznak partyjnych.
 
- Prowadzenie ćwiczeń — stopniowanie ich trudności
+Prowadzenie ćwiczeń — stopniowanie ich trudności
 
 Zwykle popełnia się ten błąd zasadniczy przy prowadzeniu ćwiczeń, że bierze się pierwsze lepsze ćwiczenie bez względu na to, czy harcerze są do niego należycie przygotowani, czy nie — i to się przerabia. Pomijając już kwestię fizycznego wysiłku — o czym była mowa i na co bardzo zwracać należy uwagę — jakże może się udać ćwiczenie skomplikowane, jeżeli harcerze nie nauczyli się jeszcze wyzyskiwania terenu, tj. korzystania z każdej zasłony, jeżeli co chwila stają bezradni, a kiedy się zdecydują, to postępują w sposób tak naiwny, że wobec sprytnego przeciwnika stają się wprost bezbronnymi?
 
@@ -195,7 +176,7 @@ Te ćwiczenia odbywają się w zastępie najpierw bez przeciwnika, potem z przec
 
 Lecz zdarza się, że mimo to dana zabawa czy gra się nie udaje. Przyczyny tego mogą być różne. Najczęstszą jest nieumiejętne wybranie terenu albo wina samego kierownika, który przez bałamutne wskazówki lub przeoczenie pewnych ważnych momentów (złe rozstawienie, zły czas, złe prawidła spotkania itp.) nieudolnie grę zorganizuje lub błędnie ją przeprowadzi. Czasem winę ponoszą niewyrobieni harcerze, których temperament w grze ponosi. Rozważny i krytyczny kierownik znajdzie właściwą przyczynę i nie wpadnie w ten sam błąd za drugim razem.
 
- Ułatwianie i utrudnianie ćwiczeń
+Ułatwianie i utrudnianie ćwiczeń
 
 Nie można każdemu zastępowi dawać ćwiczenia bezwzględnie w tej formie, w jakiej je podajemy. Jednemu trzeba je ułatwić, drugiemu utrudnić. Ułatwienie zaś polega nie tylko na skreśleniu pewnych szczegółów, które mogą wywołać bardzo zawikłane sytuacje, a pozostawieniu właściwego zadania w całej jego prostocie tak, że rozwiązanie może być tylko jedno, a droga do niego jasna i prosta — ale także, i to przede wszystkim, na więcej lub mniej szczegółowym objaśnieniu harcerzy o położeniu przeciwnika, o tym, jak dążyć do rozwiązania zadania, co grozi, a więc czego należy unikać, jak postąpić w takiej a jak w innej sytuacji itp., czyli harcerze otrzymują od kierownika wytyczne, jak mają w czasie ćwiczeń postępować.
 
@@ -203,11 +184,11 @@ U więcej sprawnych harcerzy należy się kierować zasadą, że podaje się prz
 
 Z tych powodów pożądane jest wręczanie zastępowym zamkniętych kopert z rozkazami i polecenie ich otwarcia o oznaczonej godzinie i w oznaczonym punkcie terenu. W rozkazie jest umieszczone tylko to, z czym kierownik chciał zastęp zapoznać, i zastęp znajduje się od razu w warunkach odpowiednich. Po odejściu jednego zastępu wysyła się drugi itd., nikt nie wie, czy jest przeciwnik, gdzie, bo nie wie, jaki kto rozkaz otrzymał. W każdym razie, czy wręczono koperty, czy nie, myśl przewodnia ćwiczenia i sposób jego rozwiązania muszą być podane harcerzom w sposób jasny i przystępny.
 
- Wyzyskanie czasu
+Wyzyskanie czasu
 
 Harcerze stosunkowo mało obracają się w terenie. Różne są tego przyczyny. Więc też każdą wycieczkę należy wyzyskać i czasu niepotrzebnie nie tracić. Możliwe to tylko wtedy, gdy z jednej strony zostanie ułożony dokładny plan wycieczki, z drugiej zaś, jeżeli rządząc się ekonomicznie czasem, kierownik przy sposobności jednego ćwiczenia wykona niejedno inne. I tak np. marsz, tak zazwyczaj marnowany, będzie połączony z ćwiczeniami wzrokowymi, w spostrzegawczości, z czytaniem mapy, oceną odległości (przy czym na sprawdzenie oceny nie traci się czasu, gdyż dąży się naprzód); badanie tego terenu lub szkicowanie połączy się z podchodzeniem drugiego zastępu, naukę wywiadów z przejmowaniem depesz itp. Z powyższych względów a także i dla oszczędzenia sił harcerzy ćwiczenia powinny się odbywać ile możliwości w kierunku drogi powrotnej; nie oddalamy wtedy ćwiczeniem harcerzy jeszcze bardziej od domu i nie dodajemy im drogi przy powrocie.
 
- Błędne wykonywanie ćwiczeń
+Błędne wykonywanie ćwiczeń
 
 Niewyrobionych harcerzy cechuje dziwna niecierpliwość w czasie ćwiczeń polowych. Oto starają się za wszelką cenę doprowadzić jak najprędzej do rozwiązania. I tak zdarza się często, że ćwiczenie, które przy normalnym toku powinno trwać 2—3 godzin, kończy się w kwadrans lub w pół godziny. To jest właśnie dowód małego wyrobienia uczestników. Jeżeli harcerzowi przyjdzie np. przekraść się między strażami nieprzyjacielskimi, to fryc idzie nieopatrznie, byle co najrychlej przejść na drugą stronę, i albo wpadnie w pułapkę, albo wzbudzi czujność przeciwnika — ćwik zaś potrafi być cierpliwym i czeka na sposobność; trudno w jednym miejscu, próbuje w drugim, a zawsze ostrożny, a zawsze czujny na wszystko, aż wkońcu prześlizgnie się jak wąż, nie zwróciwszy uwagi na siebie.
 
@@ -219,7 +200,7 @@ Błąd może leżeć nie tylko w przeprowadzeniu, lecz także już w samym przyg
 
 Niedokładność lub partactwo mści się na grze, psuje jej przebieg i zniechęca grających. Jeżeli się gra nie udaje, wina to zwykle kierownika. Ta dokładność jest tym więcej potrzebna, że dobre prowadzenie gier terenowych jest w ogóle rzeczą niełatwą.
 
- Dyscyplina
+Dyscyplina
 
 Mimo swobody, jaka jest nieodłączna od każdej zabawy czy polowego ćwiczenia, musi się harcerzy trzymać w pewnej dyscyplinie, która polega na bezwzględnym przestrzeganiu wszystkich przepisów, jakie w danym ćwiczeniu obowiązują. W tym kierunku nie można pobłażać, raz dlatego, że to właśnie szkoła ćwiczenia w karności, objawiającej się poszanowaniem dobrowolnie przyjętych przepisów, a po wtóre, że łamanie ich na własną korzyść jest zaprzeczeniem szlachetnej walki i współzawodnictwa, a tolerowanie tego byłoby deprawowaniem harcerzy.
 
@@ -229,13 +210,13 @@ Karność objawia się też w posłuchu względem przełożonego lub sędziego. 
 
 Wesoły nastrój i pogodny posłuch — to cechy harcerza w polu.
 
- Omówienie ćwiczenia
+Omówienie ćwiczenia
 
 Po ćwiczeniu następuje jego omówienie. Ocenia się pracę jednej i drugiej partii, podkreśla strony dodatnie i ujemne. Jeżeli idzie o błędy, to raczej zwraca się na nie uwagę harcerzy, aniżeli się je wytyka, bo omówienie ma być nauką na przyszłość a nie naganą. Podstawą do omówienia musi być jasno ujęte założenie ćwiczenia i to, co jedna a co druga strona miała wykonać. A więc np. ocenia się, czy teren był należycie wyzyskany, czy dobrze ujęto zadanie i czy sprawnie je prowadzono, czy zastęp nie dał sprowadzić się na manowce, czy ten lub ów harcerz dobrze rozkaz wykonał itp. Ostatecznie jednej stronie przyznaje się zwycięstwo.
 
 Ażeby to wszystko dobrze ująć, musi kierownik ustawicznie śledzić przebieg ćwiczenia, dobrawszy sobie ewentualnie do pomocy kilku bezstronnych, którzy mu po ćwiczeniu udzielają swych spostrzeżeń. Wypytanie zastępowych uzupełni cały obraz.
 
- Prawidła spotkania
+Prawidła spotkania
 
 W ćwiczeniach z przeciwnikiem przychodzi do spotkań, muszą więc być przepisy, które tę rzecz normują, gdyż inaczej powstanie zamieszanie, zakłócające właściwy tok ćwiczenia.
 
@@ -261,7 +242,7 @@ do sporów, każdy bowiem przymierza ją w sposób dla siebie korzystny. Przy wi
 
 Do wyliczonych prawideł można dodać ew. wymianę jeńców. Robi to kierownik, zwracając im zerwane włóczki na miejscu zbiórki, o ile ćwiczenie trwa dłuższy czas, a wymiana nie zepsuje toku ćwiczenia.
 
- Higiena polowa
+Higiena polowa
 
 Zarówno kierownik, jak i wszyscy harcerze powinni znać dokładnie przepisy higieniczne, obowiązujące w czasie wycieczek i ćwiczeń polowych, i do nich zawsze się stosować. Trudno je tutaj wszystkie przytoczyć, podajemy więc tylko najważniejsze:
 
@@ -293,11 +274,9 @@ Miejsce postoju ma być suche i niewystawione na wiatr (nie łąka); nie należy
 
 5. Nie ruszaj na wycieczkę bez apteczki polowej.
 
----
+1. Czytanie mapy w terenie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 28–45.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/001-czytanie-mapy-w-terenie/
 
 a) Na wzgórzu, skąd szeroki widok, zbiera się zastęp harcerski. Orientuje się mapę raz za pomocą busoli, to znów według znaków na mapie i ustala na niej stanowisko zastępu (patrz niżej). Następnie przy rozpatrywaniu okolicy wynajduje się to ten, to ów przedmiot terenu, z początku bliższy, potem coraz dalszy i odszukuje się odpowiedni jego znak na mapie; potem odwrotnie: wyrysowany przedmiot wyszukuje się w terenie.
 
@@ -305,7 +284,7 @@ W ten sposób poznaje się nie tylko szereg nowych znaków, ale mając możliwo�
 
 Po skończonym ćwiczeniu należy zmienić punkt obserwacyjny, tj. przejść na inne wzgórze i stamtąd patrzeć w stronę dawnego stanowiska, czyli na tę samą, poprzednio obserwowaną okolicę, lecz ze strony przeciwnej. Jakżeż inaczej przedstawi się naszym oczom ta sama okolica!
 
- Korzystanie z mapy w terenie
+Korzystanie z mapy w terenie
 
 Chcąc użyć mapy w terenie, należy ją przede wszystkim «zorientować», tj. ułożyć tak, by odpowiednimi krawędziami określała zgodnie strony świata, co da się wykonać przez oznaczenie południka geograficznego (Pn-Pd). W zorientowanej mapie górna jej krawędź jest zwrócona na północ, dolna na południe, lewa na zachód, prawa na wschód. Wszystkie linie, wyrysowane na mapie, będą wówczas równoległe do odpowia-
 
@@ -379,19 +358,15 @@ d) Tego rodzaju wgląd w teren, czyli porównywanie mapy z okolicą, uprawia z k
 
 Po drodze zwraca się uwagę na napotykane wybitne przedmioty (wieża, komin, ciekawe ukształtowanie terenu itp.), porównuje się ustawicznie rzeczy widziane z mapą i stara się zapamiętać ich położenie, przy czym często ogląda się już przebytą drogę, ażeby móc ją rozpoznać przy marszu powrotnym.
 
----
+2. Na przełaj z mapą
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 52–58.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/002-na-przelaj-z-mapa/
 
 Zastępowy robi na mapie kreskę, prowadząc ją przez możliwy do przebycia teren. Mapę wręcza jednemu harcerzowi i nakazuje mu prowadzić zastęp dokładnie według kreski. Reszta z mapami w ręku ma marsz kontrolować i na ew. wezwanie sprostować jego błędny kierunek. Prowadzący musi ustawicznie obserwować mijany teren i porównywać mijane przedmioty terenu z rysunkiem mapy, ażeby nie zejść z wytkniętego kierunku i dojść do oznaczonego celu. Wszelkie uwagi robi głośno. Doskonała to nauka czytania mapy.
 
----
+3. Wyznaczanie stron świata
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 58–59.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/003-wyznaczanie-stron-swiata/
 
 W dzień słoneczny staje na otwartej przestrzeni zastęp, jeden harcerz od drugiego w oddaleniu kilku kroków.
 
@@ -399,11 +374,9 @@ Każdy przy pomocy zegarka (p. str. 42) ustala strony świata, kładąc swą las
 
 Podobnie nakazuje się wyznaczenie laską kierunku Pn—Pd wieczorem według gwiazdy polarnej.
 
----
+4. Na przełaj z kompasem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 59.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/004-na-przelaj-z-kompasem/
 
 Po objaśnieniu budowy i sposobu użycia kompasu (busoli) w terenie rusza zastęp z kompasem w ręku w kierunku północnym, południowym, wschodnim lub zachodnim. (Przy powtórzeniu ćwiczenia wybiera się kierunki pośrednie). Wymaga się przy tym tylko ogólnego zachowania nakazanego kierunku, a rzeczą zastępowego jest wybranie najodpowiedniejszej drogi dla zastępu. On też kontroluje marsz według busoli.
 
@@ -441,11 +414,9 @@ Rys. 12.
 
 Jeżeli podziałka na stopnie umieszczona jest w kierunku odwrotnym, tj. na lewo a nie na prawo od Pn (rys. 12), mogę odczytać kąt kierunkowy wprost z busoli po wycelowaniu na punkt w terenie linii Pn—Pd (w danym wypadku 45°). Wystarczy zatem celować jak pod a), lecz zamiast zapałką — linią Pn—Pd uważając, by igła padała na 45° (w pierwszym wypadku na 315°), gdyż miałem iść w kierunku Pn—W¹).
 
----
+5. W lesie z kompasem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 59–62.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/005-w-lesie-z-kompasem/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -505,11 +476,9 @@ Ostatnie ćwiczenie jest trudniejsze i można je przerabiać tylko wtedy, gdy po
 
 img-5.jpeg
 
----
+6. W poszukiwaniu gońca
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 62–65.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/006-w-poszukiwaniu-gonca/
 
 Na podstawie mapy rozstawia się harcerzy w różnych punktach terenu, oddalonych od siebie o kilkaset kroków. Stanowisko każdego jest reszcie nieznane. Jeden staje np. przy skrzyżowaniu dróg, drugi przy moście, trzeci w wąwozie, na skraju lasu, pod samotnym drzewem itp. Każdy ma swój numer, który powinien zapamiętać.
 
@@ -517,11 +486,9 @@ Jeden pozostaje przy zastępowym i ten zostaje wysłany do harcerza Nr 1, przy c
 
 O ile mają ze sobą zawodniczyć 2 zastępy, tworzy się placówki z 2 harcerzy (biały i czerwony), a śle się 2 posłańców w strony przeciwne z rozkazami do najbliższych placówek. Rozkazy te są rzeczywiście odmienne. Wygrywa ten zastęp, który spełni zadanie w krótszym czasie.
 
----
+7. W ukryciu do znikającego celu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 65–66.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/007-w-ukryciu-do-znikajacego-celu/
 
 Wskaż zastępowi daleki a nie zanadto wybitny, a z drugiej strony nie nazbyt trudny do rozpoznania i odnalezienia przedmiot terenu. Pozwól go obserwować przez chwilę dla ustalenia jego położenia względem innych wybitnych przedmiotów, a potem każ dotrzeć do niego dowolną drogą i to, o ile się da, w ukryciu. A wybierz taki przedmiot w nieznanym a przynajmniej mało znanym terenie, który znikać będzie z oczu w czasie pochodu. Utrudnisz ćwiczenie, jeżeli każesz naprzód iść przez 5—10 minut w pewnym kierunku, a dopiero po tym czasie zawrócić na poszukiwanie wskazanego przedmiotu.
 
@@ -529,11 +496,9 @@ Po zaobserwowaniu położenia przedmiotu względem innych okolicznych zastęp b�
 
 Takie wypadki zachodzą często przy wysyłce patrolu na wywiady, gdy brak zastępowi mapy, gdy musi schodzić z drogi nieprzyjacielskim oddziałom, gdy musi unikać zamieszkałych miejsc itp.
 
----
+8. Tą samą drogą z powrotem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 66–67.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/008-ta-sama-droga-z-powrotem/
 
 Ćwiczenie to odbywa się w nieznanym terenie, a przynajmniej nie wolno używać dróg znanych. Zastęp wie, że po przejściu pewnej przestrzeni, np. kilku kilometrów i po kilkakrotnej zmianie kierunku marszu ma powrócić na miejsce wymarszu dokładnie tą samą drogą, którą przeszedł. Wobec tego każdy harcerz stara się podczas marszu zapamiętać wybitne szczegóły przebywanej drogi, np. charakterystyczny głaz, zaporę leśną, złamane drzewo, komin fabryczny, widziany z pewnego punktu itp., oraz ogląda się często, ażeby je i po przejściu zaobserwować, gdyż przedmioty te inaczej się przedstawiają ze strony przeciwnej. Nawet w lesie można zapamiętać drogę, zwracając uwagę na ukształtowanie terenu, na przebieg wądolów i wzniesień terenu.
 
@@ -543,11 +508,9 @@ Za drugim razem ćwiczenie się utrudnia przez to, że powrót utrzymuje się w 
 
 Mniej wyrobionym pozwala się znaczyć drogę w sposób nie bijący w oczy i to tylko gdzieniegdzie, np. na rozstajnych drogach. Może również cały zastęp razem powracać (jeden prowadzi), a w takim razie kartek się nie rozmieszcza.
 
----
+9. Najkrótszą drogą z powrotem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 67–68.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/009-najkrotsza-droga-z-powrotem/
 
 a) Kierownik oznacza swe stanowisko chorągwią i rozsyła kilka zastępów w różnych kierunkach z poleceniem wysyłania w określonych odstępach czasu harcerzy z fikcyjnymi raportami, tj. jedynie z kartką, na której zaznaczono liczbę porządkową raportu, miejsce wysyłki (podług mapy) i godzinę, o której gońca wyprawiono. Każdemu gońcowi wskazuje się kierunek, w którym ma szukać kierownika. Winien on iść najbliższą drogą. Gdy nadejdzie, kierownik zapisuje mu na kartce godzinę przybycia dla późniejszego sprawdzenia, kto powrócił w dobrym czasie.
 
@@ -559,11 +522,9 @@ b) W dzień pochmurny, gdy wykluczona jest orientacja według słońca, a także
 
 Ćwiczenie to można też inaczej ułożyć. Oto z powrotem prowadzi jeden wyznaczony harcerz, a kierownik z mapą w ręku kontroluje jego drogę, zupełnie go nie poprawiając. Gdy pierwszy na dobre się zabłąka i idzie niejako po omacku, bierze się na przewodnika drugiego z kolei itd., aż wreszcie jeden doprowadzi do celu. Można też pozwolić na używanie busoli podczas marszu.
 
----
+10. Etapami do celu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 68–69.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/010-etapami-do-celu/
 
 Zastęp rusza za zastępem co 10 minut. Droga zręcznie ułożona prowadzi przez skały, rowy, płoty, krzaki, las itp., jednym słowem, przez rozmaity teren, ale na niewielkiej przestrzeni najwyżej kilku kilometrów. Każdy zastęp ma drogę dokładnie wyznaczoną na mapie, a może lepiej na pobieżnym szkicu, na którym zaznaczono także poszczególne etapy drogi, gdzie każdy zastęp ma się przez 2 (3) minuty zatrzymać. Który zastęp przyjdzie w najkrótszym czasie do mety, oznaczonej chorągiewką? Na każdym etapie jest obecny bezstronny, który stwierdza przybycie zastępu i kontroluje długość odpoczynku. Inni rozmieszczeni w miejscach, skąd ma się przegląd okolicy, kontrolują marsz. Biegać bowiem nie wolno pod groźbą zdyskwalifikowania.
 
@@ -573,11 +534,9 @@ Ponieważ nie idzie tu o zwyczajny wyścig, lecz raczej o szybkie orientowanie s
 
 Ćwiczenie powinno się odbywać w mało znanym terenie.
 
----
+11. Po linii kierunkowej
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 69–70.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/011-po-linii-kierunkowej/
 
 Oznaczony na mapie kierunek można przy pomocy kompasu (busoli) przenieść w teren:
 
@@ -621,11 +580,9 @@ Jeżeli harcerze mają wprawę w używaniu busoli, można im nie podawać punktu
 
 Jeżeli jest do rozporządzenia większa liczba busoli, może każdy harcerz iść na własną rękę, a wtedy zobaczy się, kto szedł w najlepszym kierunku. Ćwiczenie to jest bardzo dobre.
 
----
+12. Odnajdywanie drogi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 70–73.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/012-odnajdywanie-drogi/
 
 Rozłóż mapę, narysuj na niej ołówkiem bardzo dokładnie drogę, którą ma zastęp przebyć, poprowadź ją częścią przez szosę, potem przez las, łąkę, most itp., i oznacz punkt, do którego ma zastęp dotrzeć. Tę drogę na mapie obserwuje zastęp przez kilka minut, a potem wyrusza, ale już bez mapy. Przez każdy odcinek drogi prowadzi inny harcerz, a każdy znaczy przebytą drogę kredą, gałązkami, kamieniami itp. Po przybyciu na miejsce i po postoju wraca się tą samą drogą, ale już z mapą w ręku i stwierdza, gdzie były zboczenia od nakazanej drogi. (Każdy utrwala sobie w pamięci przy czytaniu mapy obraz całej drogi, dzieląc ją sobie na odcinki, np. szosą na Z do kapliczki — ścieżką przez pole na Pn do mostu — na komin fabryczny aż do lasu — przesiekiem na Pn W itd.).
 
@@ -633,11 +590,9 @@ Może lepsza jest taka odmiana tego ćwiczenia, że każdy harcerz zastępu prze
 
 Ćwiczenie to jest poniekąd odwrotne do ćwiczenia z pod l. 47 b. Tutaj utrwala się w pamięci wygląd drogi na mapie i ważne przedmioty pobocznego terenu, a odnajduje się ją w terenie, tam pamięta się drogę w terenie, a potem szkicuje się ją z pamięci.
 
----
+13. Na wywiad dowolną drogą
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 73–74.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/013-na-wywiad-dowolna-droga/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -645,11 +600,9 @@ Zastępowy wskazuje na mapie każdemu harcerzowi punkt, który ma w terenie wyna
 
 Odległość dla wszystkich powinna być mniej więcej jednakowa, podobnie i samo zadanie powinno im zająć taki sam czas. Kto przyniesie pisemny wywiad w określonym czasie? (Należy powrócić bez względu na ukończenie zadania). Ścisłość wywiadu należy sprawdzić. Całe zadanie powinno się odbyć w mniej znanym terenie.
 
----
+14. Za szkicem drogi — do kryjówki
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 74–75.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/014-za-szkicem-drogi-do-kryjowki/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -657,11 +610,9 @@ Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
 Szkic sporządza się bez mapy, nie mogą w nim widnieć nazwy miejscowości. Podczas poszukiwania nie wolno również korzystać z mapy, wypytywać się przechodniów ani wysyłać pojedynczych harcerzy dla przeszukania terenu. Oczywiście kryjówka nie może być w głębokim lesie. Harcerz mający szkic powinien uważać, żeby kierunkiem swego marszu nie zdradzić kierunku, w jakim się kryjówka znajduje.
 
----
+15. Czy znajdziesz?
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 75.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/015-czy-znajdziesz/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -677,11 +628,9 @@ Można dodać prawidło, że czerwoni muszą działać razem i nie wolno im rozs
 
 Mamy przykład, jak mały na pozór dodatek może z gruntu zmienić charakter ćwiczenia. Można go stosować w całym szeregu innych ćwiczeń, rozszerzając przez to niepomiernie ich zasób.
 
----
+16. Z pobieżnym szkicem w ręku
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 75–76.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/016-z-pobieznym-szkicem-w-reku/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -697,11 +646,9 @@ img-8.jpeg
 
 Rys. 19.
 
----
+17. Po róży wiatrów
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 77.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/017-po-rozy-wiatrow/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -717,11 +664,9 @@ Ażeby zabawa się udała, musi kierownik przede wszystkim poumieszczać pierwsz
 
 Jeżeli komu nie uda się znaleźć za pierwszym marszem drugiej chorągiewki, powinien wrócić do pierwszej i jeszcze raz podążać pod podanym kątem, a nie szukać chorągiewki bezmyślnie wokoło. Nie należy zatem zabierać pierwszej chorągiewki, dopóki się drugiej nie znajdzie.
 
----
+18. Szukanie maszerującego oddziału
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 78–79.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/orientowanie/018-szukanie-maszerujacego-oddzialu/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -761,11 +706,9 @@ Tymczasem spod lasku L (dokąd został wysłany patrol wywiadowczy) śle patrol 
 
 Przed ćwiczeniem trzeba ustalić warunki ew. spotkania z nieprzyjacielem.
 
----
+19. Widzialność przedmiotów
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 79–82.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/019-widzialnosc-przedmiotow/
 
 Podane ćwiczenia oprócz wyrabiania bystrości wzroku i spostrzegawczości mają na celu pouczyć, jak oświetlenie, barwa, tło, wielkość przedmiotu i jego nieruchomość lub ruchomość wpływają na jego widzialność, tj. na łatwiejsze lub trudniejsze jego rozróżnienie.
 
@@ -779,11 +722,9 @@ c) Jeden stoi, drugi klęczy, trzeci leży, wszyscy blisko siebie, jednakowo ubr
 
 d) Na jednakowym tle i w jednakowym ubraniu jeden harcerz stoi lub leży spokojnie, drugi chodzi, klęka itp. Potem obaj znikają i znów się pokazują, lecz pierwszy ukazuje się i znika powoli, a drugi szybko. Wniosek: jeżeli patrzą w twoją stronę, nie ruszaj się, a jeżeli to zrobić musisz, poruszaj się pomalu.
 
----
+20. Marsz w prostym kierunku
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 86–87.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/020-marsz-w-prostym-kierunku/
 
 Od zatkniętej w ziemię laski zastępowego idą harcerze po kolei w prostym kierunku na oznaczony cel (pień drzewa, krawędź domu itp.). Podczas marszu pomagają sobie w dokładnym utrzymaniu kierunku, wybierając pośrednie punkty (kamyki, grudki ziemi, jasne lub ciemne plamy gruntu itp.), leżące na linii marszu. Po przejściu 100 (ew. 200—400) kroków każdy zatyka laskę w miejscu, w którym stanął. Zastępowy, patrząc przez swą laskę na cel, mierzy wielkość zboczenia od linii marszu; wygrywa ten, kto najmniej zboczył.
 
@@ -791,21 +732,17 @@ Zboczenie mierzy się zawsze z tego samego stanowiska, trzymając linijkę pozio
 
 Z początku idzie się na mniejszą, potem na większą odległość (także biegnie), naprzód po równym, a potem po nierównym terenie, lecz zawsze przy stale widzialnym celu.
 
----
+21. Wytyczanie prostej busolą
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 87.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/021-wytyczanie-prostej-busola/
 
 Idzie o wytyczenie prostej linii w pewnym określonym kierunku, np. W—Z. Pierwszy harcerz staje z busolą w ręku twarzą ku zachodowi, drugi idzie według busoli 30—50 kroków w tym kierunku, trzeci dalsze kilkadziesiąt kroków, po czym kryje dwóch poprzednich. Następnie rusza dalej pierwszy harcerz, stając na linii z poprzednimi itd. Linię przedłuża się dowolnie, znacząc prętem lub kamieniem każde opuszczone stanowisko.
 
 W ten sam sposób można wytyczyć linię w potrzebnym kierunku w nocy za pomocą latarek.
 
----
+22. Gra Kima w terenie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 88.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/022-gra-kima-w-terenie/
 
 Wszyscy stoją tyłem do terenu, który będzie przedmiotem obserwacji. Oznacza się jego granice na prawo i na lewo wybitnymi, łatwo w oko wpadającymi przedmiotami. («Będziecie obserwować teren na lewo po tor kolejowy, na prawo po rzekę»). Teraz «w tył zwrot» i każdy obserwuje w skupieniu przez 1 minutę. Znowu «w tył zwrot» i każdy pisze odpowiedzi na szereg pytań: «Ile kominów na budynku fabrycznym nad rzeką? — Jakiej barwy domek pod lasem? — Co ma ciekawego na dachu? — Jakie tło kaplicy przy szosie? — Co stoi przy topoli na łące?» itp. Zgadywać nie wolno, każdy daje odpowiedź, o ile daną rzecz zauważył. Licząc punktami dobre odpowiedzi, przekona się zastępowy, kto był najlepszym obserwatorem.
 
@@ -813,19 +750,15 @@ Można podać do obserwacji tylko jeden przedmiot, np. budynek fabryczny, a pote
 
 Zamiast odpowiedzi na pytania można żądać opisu terenu i to z początku bez odwracania się od niego. To rzecz trudniejsza, niż się na pozór wydaje. Zaczyna się od ukształtowania terenu, a potem przechodzi się do opisu przedmiotów. W każdym razie po ćwiczeniu powinno się jeszcze raz oglądnąć teren, ażeby każdy mógł sprawdzić braki w odpowiedziach.
 
----
+23. Co widzisz?
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 88–89.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/023-co-widzisz/
 
 —W czasie marszu na ćwiczenia zadaje zastępowy szereg pytań, np. «Ile krów pasie się na pastwisku? — Ile jest drzew w grupie na łące? — Ile okien w budynku przy szosie? — Ile wybitych szyb? — Ile wagonów w jadącym pociągu? Ilu ludzi pracuje w polu? Ilu z nich bez nakrycia głowy? — Ile kaczek pływa po stawie?» itp. Każdy po krótkiej obserwacji (liczyć do 5 lub 10) zapisuje odpowiedź. Rzecz się sprawdza, a za najlepsze odpowiedzi daje się punkt. Kto po przyjściu do celu wykaże najwięcej uzyskanych punktów? Tego rodzaju zawodnictwo może się odbyć i między dwoma zastępami. Każda odpowiedź dobra liczy się wtedy na korzyść nie harcerza, lecz jego zastępu.
 
----
+24. Kratka
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 89.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/024-kratka/
 
 Na pniu, w wysokości oczu umieszcza się tekturę pokratkowaną w 16 kwadratów o wymiarach $6 \times 6$ cm.
 
@@ -847,11 +780,9 @@ Zastępowy kontroluje kartkę, stwierdza jej poprawność lub błędność (w ty
 
 Tektura ma służyć do dłuższego użytku, nie rysuje się więc liczb na niej, lecz na oddzielnych kartkach, które się umieszcza w kratkach, zmieniając przy tym zarówno liczby, jak i ich rozmieszczenie.
 
----
+25. Obserwacja drogi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 89–90.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/025-obserwacja-drogi/
 
 Obserwację można skierować nie tylko na specjalnie wskazane przedmioty, lecz również na wszystko, co się w czasie marszu mija, tak na konfigurację terenu na prawo i na lewo od drogi, jak i na przedmioty bliskie i dalekie. Spostrzeżenia należy ponadto zapamiętać. Złoży się z tego odmienne ćwiczenie:
 
@@ -861,11 +792,9 @@ Znowu, jak poprzednio, każdy pisze odpowiedzi, nie zdradzając ich przed reszt�
 
 Ćwiczenie znacznie się ułatwi przez zapowiedź, że zadawane będą tylko pytania dotyczące przyrody albo tylko przedmiotów sztucznych mijanych podczas marszu, albo czynności, widzianych po drodze, albo rzeczy niezwykłych itp. Również łatwiejsze będzie ćwiczenie, jeżeli pytania stawiać się będzie, skoro się tylko minie dany przedmiot a nie dopiero po przebyciu całej drogi.
 
----
+26. Dziwna droga
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 90–91.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/026-dziwna-droga/
 
 Przez urozmaicony teren (odcinki lasu, zabudowania, zarośla, wądoły etc.) wiedzie trasa — wybrana przez zastępowego — o długości paruset a nawet tysiąca czy dwóch tysięcy kroków. Tę trasę przechodzi cały zastęp, by ją dobrze poznać i zatrzymuje się u końca drogi.
 
@@ -877,21 +806,17 @@ Można przy tym określić z góry najdłuższy dopuszczalny czas, w jakim nale�
 
 Zabawa nadaje się i do zawodów między zastępami. Wtedy wypuszcza się w drogę harcerza raz z jednego, raz z drugiego zastępu, a każdy zapisany przedmiot liczy się za 1 punkt na korzyść zastępu.
 
----
+27. Kto wyszuka?
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 91–92.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/027-kto-wyszuka/
 
 Stoimy na wzgórzu, skąd dość obszerny widok. Pada pytanie: «Gdzie jest kapliczka w otoczeniu drzew?» Wszyscy pilnie przeszukują teren. Okrzyk — ktoś ją spostrzegł i wskazuje ręką w tym kierunku. Teraz opisuje dokładnie jej położenie, a za odkrycie otrzymuje punkt. Odwracamy się w stronę przeciwną, po czym pytanie: «Kto widzi czarną krowę?» Wzrok leci w dal, wszyscy pilnie obserwują, ktoś krowę wyszukał. «Gdzie figura przy drodze? Gdzie kładka przez potok?» itp. Dziesięć takich pytań, zawsze punkt jeden za odnalezienie. Kto ich zdobędzie najwięcej?
 
 Wprawnym wybiera się drobne, trudne do wyszukania przedmioty, początkującym łatwe.
 
----
+28. Magiczny zakątek
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 92.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/028-magiczny-zakatek/
 
 Zastęp obserwuje przez kilka minut odcinek terenu o granicach dokładnie określonych przez zastępowego (kilkaset metrów wszerz i w głąb). Po obserwacji odchodzi w miejsce zakryte, skąd tego odcinka nie widać.
 
@@ -903,11 +828,9 @@ Przedtem poucza zastępowy, że obserwacja nie może być bezładna, że naprzó
 
 Z zabawy tej można zrobić zawody między dwoma zastępami.
 
----
+29. Od placówki do placówki
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 92–93.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/029-od-placowki-do-placowki/
 
 Na miejscu zboru pozostaje zastęp czerwonych. Zastęp białych rusza w drogę i co kilkaset kroków pozostawia grupkę harcerzy. W jednym punkcie staje trzech, w innym jeden, potem dwóch itd. Droga patrolu prowadzi przez różny teren i w różnych kierunkach i to tak, aby ostatnia grupka znajdowała się mniej
 
@@ -925,11 +848,9 @@ Podobnie rozstawia się potem czerwonych, a biali obchodzą placówki. Jeżeli i
 
 Zwrócić należy uwagę harcerzy na to, że informacje, dawane gońcom, muszą być dokładnie te same dla każdego. Gońcy ruszają w kierunku odwrotnym od tego, w jakim placówki rozstawiono, gdyż inaczej nie mogliby otrzymać objaśnień co do dalszej drogi. Przy powtórnym rozstawieniu grup należy zachować między nimi dokładnie te same oddalenia.
 
----
+30. Harcerskie łowy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 93–95.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/030-harcerskie-lowy/
 
 W lesie szpilkowym znajduje się wielobok obwiedziony sznurkiem o średnicy kilkudziesięciu kroków.
 
@@ -939,11 +860,9 @@ Zastęp uzbrojony w szyszki (przedtem wyprawa po nie) rusza w poszukiwanie tego 
 
 Jeżeli zwierzęta umieszczono w dobrych ukryciach tak, że je spostrzec można tylko z pewnego punktu, wypatrywanie ich nie będzie zbyt łatwe. Gwizd zakończa łowy$^{1)}$.
 
----
+31. Szukanie roślin
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 95–96.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/031-szukanie-roslin/
 
 Zastępowy rozdaje między harcerzy cząstki 10 poprzednio zebranych roślin i nakazuje im je wyszukać i przynieść do obozu. Są to oczywiście rośliny, które albo są w dalszym otoczeniu obozu, albo których nie spotyka się na każdym kroku.
 
@@ -959,11 +878,9 @@ Przy tego rodzaju zabawach powinien mieć zastępowy klucz do oznaczania roślin
 
 Podobną zbiórkę można robić z owadami lub minerałami.
 
----
+32. Kto się pomyli?
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 96–97.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/032-kto-sie-pomyli/
 
 Sygnalizację można uprawiać w formie zabawy lub gry. Oto jedna dla początkujących:
 
@@ -990,11 +907,9 @@ Na każdą literę zapamiętaj jeden wyraz, zaczynający się od tej właśnie l
 
 Niemniej ważne jest opanowanie sygnalizowania semaforem, tarczą, latarką itp.
 
----
+33. Przez łańcuch stacji
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 97–98.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/033-przez-lancuch-stacji/
 
 Kilka zastępów (najmniej dwa) rozstawia się w terenie w równych odległościach od miejsca wskazanego im na mapie, np. od wzgórza ×. Ku temu wzgórzu ruszają wszystkie o oznaczonym czasie zostawiając w miejscu wymarszu 3 ludzi przy zatkniętej chorągwi. Po drodze rozstawiają stacje sygnalizacyjne (najmniej jedna) tak, że ostatecznie na szczyt wzgórza dojdzie grupka z 2—3 harcerzy. W ten sposób powstaje łańcuch stacji, przy czym rozstawia się je tak w terenie, by każda była widzialna tylko dla sąsiedniej stacji.
 
@@ -1002,11 +917,9 @@ Kto dojdzie do wzgórza, ten otrzymuje od stojącego tam harcerza pisemny rozkaz
 
 Rozkaz powinien być krótki, i jednak dla wszystkich zastępów, np. «Rozpalić ognisko o silnym dymie».
 
----
+34. Sekretna depesza
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 98–99.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/034-sekretna-depesza/
 
 Przez łańcuch stacji sygnalizacyjnych idzie ważna, tajna depesza białych. Idzie o to, by ją przejąć.
 
@@ -1024,11 +937,9 @@ Treść tajnej depeszy zostaje wręczona przez kierownika tylko stacji początko
 
 Jeżeli który z patroli zostanie spostrzeżony przez jedną ze stacji, to odpada z zawodów, choćby nawet dobrze przejął depeszę.
 
----
+35. Na migi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 99–100.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/035-na-migi/
 
 Na większe odległości porozumiewają się harcerze za pomocą sygnalizacji chorągiewkami (w nocy latarką), na mniejsze za pomocą znaków ręką, czapką lub laską. Jest szereg takich znaków, wyrażających najważniejsze czynności w czasie podchodzenia, np. «naprzód — biegiem — w tył — zbiórka — padnij» itp. Lecz te nie wystarczają, bywają bowiem rozkazy, które trudno wyrazić za pomocą tych kilku konwencjonalnych znaków, a nie można ich podać ani sygnalizacją, ani głosem. Harcerz powinien się nauczyć niejako czytać myśl swego zastępowego podawaną znakami, ilustrującymi tę myśl możliwie najlepiej. Pole tu do pomysłowości dla podającego, pole do intuicji dla odbierającego znaki. Tę wprawę tak w zręcznym podawaniu, jak i w składnym odczytywaniu należy zdobyć odpowiednim ćwiczeniem.
 
@@ -1044,11 +955,9 @@ Kilku harcerzy stoi na wzgórzu, wcale się nie kryjąc. Widać ich z daleka. Te
 
 Nieprzyjaciel śledzi, skąd wróg nadchodzi, a dojrzawszy go, stara się go nie spuścić z oczu. Notuje przy tym wszystkie niezręczności w podchodzeniu, wszystkie błędy, a potem podaje je zastępowemu. W ten sposób ma się dobrą kontrolę sprawności poszczególnych harcerzy i wyciąga naukę na przyszłość.
 
----
+36. Za znakami w szkicu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 100–102.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/036-za-znakami-w-szkicu/
 
 Zastępowy wręcza harcerzom kartkę, w której są wyrysowane tylko konwencjonalne znaki różnych przedmiotów terenu i to w tej kolei, w jakiej maszerujący zastęp może je napotkać. Droga marszu jest harcerzom nieznana, podaje się bowiem tylko początkowy jej kierunek, np. Pn W. Na kartce znajduje się np. rysunek krzyża przydrożnego, potem drogi polnej, komina fabrycznego, mostu itd. Ostatni znak jest celem marszu.
 
@@ -1062,19 +971,15 @@ Można także dać taką kartkę każdemu z zastępu, a wówczas puszcza się ic
 
 Podczas powrotnej drogi porównuje się szkice z terenem i zaznacza w nich niedokładności lub błędy. Robi to nie ten harcerz, który dany szkic wykonywał.
 
----
+37. Za znakami pierwszego
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 102–103.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/037-za-znakami-pierwszego/
 
 Jeden harcerz idzie wytyczoną na mapie drogą i robi najrozmaitsze umówione znaki (kredą, złożonymi patykami, ułożonymi kamieniami, związaną trawą lub gałązkami itp.). Kolejność znaków i ich rodzaj zapisuje na kartce. Za nim zdąża reszta, harcerz za harcerzem co kilka minut. Każdy śledzi za znakami, a zauważone notuje na kartce. Ostatni zamazuje ponadto wszystkie znaki. Kto ich najwięcej zapisał? — Przy tym ćwiczeniu harcerze nie tropią za znakami, lecz je jedynie wyszukują, znając drogę marszu.
 
----
+38. Jak każą znaki
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 103.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/038-jak-kaza-znaki/
 
 Ćwiczenie poprzednie można inaczej ułożyć. Oto harcerz, idący na czele, nie robi wprawdzie umówionych, ale nic nie znaczących znaków, lecz jedynie takie, które mają określone znaczenie. Postępujący za nim zastęp śledzi za znakami i odpowiednio się zachowuje. Takich znaków jest mnóstwo, każdy zastęp oprócz ogólnie znanych może mieć także swoje tajemne znaki. I tak np. strzałka, czy to z patyków czy kredą zrobiona, oznacza kierunek marszu, potem zastęp trafia na znak zabraniający iść dalej i znak, że opodal jest ukryty list, który rzecz objaśnia, potem znak na zatrzymanie się, na niebezpieczeństwo (szybka rozsypka) itd.
 
@@ -1111,11 +1016,9 @@ Rys. 26.
 
 Każdy zastęp może mieć ponadto swoje własne, tajne, sobie tylko znane znaki.
 
----
+39. Ocenianie odległości
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 103–105.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/039-ocenianie-odleglosci/
 
 a) Odmierz przestrzeń 100 m (na szosie masz ją między dwoma kamieniami drogowymi) i każ całemu zastępowi przemierzyć ją krokami podwójnymi, tj. licząc przy każdym stąpnięciu lewą nogą. Po zrobieniu 66,5 takich kroków podwójnych powinien zastęp stanąć u mety. Lecz jedni do niej nie dojdą, inni może ją miną — pierwsi robili za małe, drudzy za duże kroki. Teraz zastęp idzie z powrotem, a jeżeli będzie potrzeba, to potem jeszcze po raz trzeci i czwarty, aż każdy harcerz, robiąc 133 kroki, przejdzie dokładnie 100 m. W ten sposób każdy odczuje napięcie mięśni, potrzebne do zrobienia kroku równego 75 cm, a potem, mierząc krokami jakąkolwiek przestrzeń, będzie się starał zawsze odczuć ten sam stopień napięcia, czyli będzie wykonywał normalne kroki po 75 cm.
 
@@ -1161,7 +1064,7 @@ Przy takim ćwiczeniu każdy wysłany musi mieć podaną odległość, w jakiej 
 
 Podobnie jak osoby ocenia się potem i różne przedmioty terenu, np. odległość kościoła, domu, wozu itp.
 
- Wzór karty oceny odległości
+Wzór karty oceny odległości
 
 Zastęp Nazwisko
 
@@ -1213,29 +1116,23 @@ Harcerz ocenił ją na 1.000 m, a więc błąd wynosi + 250 m.
 
 W tabeli w poziomej rubryce obok cyfry 750 a w pionowej pod cyfrą błędu 250 znajdujemy cyfrę 33 — zatem % błędu wynosi + 33%.
 
----
+40. Ocena w ciemności
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 105–111.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/040-ocena-w-ciemnosci/
 
 Ciemny wieczór. Jeden harcerz rusza w pole licząc kroki. Po pewnym czasie staje, a na gwizd zastępowego błyska światłem elektrycznej latarki na przeciąg 5 sekund. Następnie robi znak, gdzie stał, a sam odchodzi na bok lub się ukrywa. Reszta ocenia, jak daleko było światło i w jakim kierunku zabłysło. Potem ruszają wszyscy, a każdy staje w miejscu, gdzie według jego przypuszczenia zabłysło światło. Kto stanie najbliżej — a kto poszedł w najlepszym kierunku? Kto najlepiej ocenił, ten zabiera latarkę i odchodzi w pole, reszta będzie oceniać.
 
----
+41. Błędny ognik
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 111.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/041-bledny-ognik/
 
 Dwóch harcerzy idzie w pole z elektryczną latarką. W dwie minuty później rusza reszta w pościg za nimi. Ścigani co minutę błyskają światłem, ciągle zmieniając miejsce, ażeby ujść pogoni. Gdy jest źle, rozłączają się, ażeby rozdzielić ścigających; ten, który nie ma latarki, stara się jak najwięcej ściągnąć na siebie prześladowców, ażeby pomóc towarzyszowi. Obaj uciekający powinni się przedtem ułożyć między sobą co do znaków porozumiewawczych. Latarka przechodzi przy tym z rąk do rąk, a zawsze do tego, który w mniejszym niebezpieczeństwie.
 
 W oznaczonym czasie ma się osaczyć niosącego latarkę i wziąć go do niewoli. Teren, wyznaczony na ćwiczenie, powinien być dość obszerny, ale ograniczony.
 
----
+42. Miej oczy otwarte
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 111.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/042-miej-oczy-otwarte/
 
 Wydaje się rozkaz harcerzowi białemu: «Pójdziesz 10 minut szosą, potem 300 kroków w kierunku Pn W, tam trafisz na kapliczkę w otoczeniu drzew, gdzie się ukryjesz. Nadejdzie czerwony harcerz, śledź go, bo potem opiszesz, co robił».
 
@@ -1251,11 +1148,9 @@ Po odejściu czerwonego harcerza odchodzi i biały niepostrzeżenie. Zastępowy,
 
 W ten sposób można rozstawić szereg harcerzy w różnych punktach, a innym dać zlecenie wykonania jakiegoś zadania w tych samych punktach. Można wysłać także cały zastęp, któremu trudniej się ukryć tym bardziej, jeśli nadejdzie nie jeden, lecz kilku nieprzyjaciół.
 
----
+43. Wypatrywanie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 112–113.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/043-wypatrywanie/
 
 Na terenie do 1.000 m w głąb, a kilkaset metrów wszerz, którego boczne granice ustalono, rozstawia się zastęp czerwonych. Jeden leży, klęczy lub stoi bliżej, drugi dalej, w jednym miejscu stoi jeden harcerz, w drugim dwóch razem itd. Odległość 100—200—300 m itd. aż do 1.000 m zostały poprzednio przez obu zastępowych odmierzone i zanotowane przedmioty terenu, które w tych odległościach się znajdują.
 
@@ -1269,11 +1164,9 @@ O ile idzie o zawodniczenie, po ukończeniu ćwiczenia oblicza się procenty bł
 
 Ćwiczenie to można nieco odmienić, określając czas obserwacji (np. do 5 minut), przy czym każdy oddzielnie swe spostrzeżenie zapisuje notując dokładnie, gdzie i w jakiej pozycji znajduje się szukany. Potem zbiera się kartki dla przekonania się, kto najwięcej harcerzy odkrył.
 
----
+44. Znikające głowy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 113–114.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/044-znikajace-glowy/
 
 W ukryciu, w wąwozie czy na zboczu wzgórza, staje zastęp harcerski (w danym wypadku 8 harcerzy), a na krawędzi wąwozu zastępowy z gwizdkiem i chorągiewką w ręce. Skrzydła kryjówki, na kilkanaście do kilkudziesięciu kroków długiej, oznacza się widocznymi z dala znakami (chorągiewkami). W odległości 300—500 kroków staje podobnie w ukryciu drugi zastęp, a nieukryty jego zastępowy z chorągiewką. Pierwszy zastęp będzie pokazywał się co pewien czas w różnym ustawieniu, drugi będzie obserwował. Zastępowy ma kartkę, na której zaznaczono 8—10 kolejnych zmian ustawienia. Np.:
 
@@ -1290,11 +1183,9 @@ Na rozkaz zastępowego ustawiąją się harcerze wzdłuż wąwozu według pierws
 
 Ćwiczenie można ułatwić, jeżeli da się mniejsze oddalenie, jeżeli harcerze będą się wychylać nieco wyżej, jeżeli przez 2 minuty obserwacji nie robi się żadnych zmian w ustawieniu przez usuwanie jednych a wsuwanie drugich itp. Odwrotnie, można też rzecz w różny sposób utrudniać. W każdym razie krawędź wąwozu powinna być gładka, nie porośnięta np. wysoką trawą, w której trudno byłoby dojrzeć głowę.
 
----
+45. Kozackim procederem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 114–116.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/045-kozackim-procederem/
 
 a) Zastęp czerwonych leży w ukryciu, biali w liczbie dwa razy większej znajdują się w odległości 200—300 kroków. Wszyscy mają na przodzie kapelusza przypięte kartki z trzycyfrowymi liczbami. Każda cyfra na 5—6 cm wysokości, a 3 cm szerokości; rysuje się je tuszem, kreską na 1 cm grubą.
 
@@ -1320,11 +1211,9 @@ Dlatego bierze się w ocenę odległość wszystkich «żywych» tej partii, kt�
 
 Gry te ćwiczą wzrok i uczą podchodzenia ku przeciwnikowi przy wyzyskiwaniu wszelkich osłon leżących na drodze.
 
----
+46. Szkic drogi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 116–118.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/046-szkic-drogi/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1334,11 +1223,9 @@ Zacząć należy od robienia szkicu kartograficznego z jednego punktu metodą bi
 
 Równie ważną rzeczą jest nauczenie się robienia szkicu perspektywicznego, który powinien być jak najprostszy, wykonany w ogólnych zarysach, bo wtedy występuje rysunek wyraziście, na czym przede wszystkim zależy.
 
----
+47. Szkic z pamięci
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 118–119.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/047-szkic-z-pamieci/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1350,11 +1237,9 @@ b) Zastęp obserwuje drogę, którą kroczy, jej skręty, rozwidlenia, punkty ob
 
 Potem porównuje się szkic drogi z mapą dla przekonania się, jakie popełniono błędy.
 
----
+48. Opuszczony biwak
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 119–120.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/048-opuszczony-biwak/
 
 Zastęp obozuje na polanie: rozbija namioty, zakłada ogniska, gotuje itd., wykonując różne czynności obozowe. Po pewnym czasie opuszcza obóz i nie tylko nie zaciera śladów obozowiska, ale przeciwnie pozostawia różne drobne przedmioty i znaki swego pobytu. (Wszystko to można zanotować).
 
@@ -1366,11 +1251,9 @@ Na co należy zwracać uwagę? Ile było ognisk, — jak długo ogień się pali
 
 Przy powtórzeniu ćwiczenia zmienia się rodzaj śladów.
 
----
+49. Podarte pismo
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 120–121.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/049-podarte-pismo/
 
 Na podstawie podartych strzępków papieru ma się dojść, jaka jest treść pisma.
 
@@ -1380,19 +1263,15 @@ W ćwiczeniu tym może zawodniczyć kilka zastępów. Wtedy bierze się tyle ćw
 
 Na dany znak rozbiegają się zastępy. Jedni zbierają skrzętnie strzępy, drudzy składają je i starają się treść odczytać. Potem następuje wykonanie napisanego rozkazu. Ten zastęp wygrywa, który najwcześniej go wykona. Rozkaz może brzmieć np.: «Zastęp ma stanąć w szeregu wzdłuż prawego brzegu potoku, złożyć rynsztunek za sobą zatrzymując laski, a jego zastępowy ma przyjść do mnie i oznajmić, że zastęp gotowy».
 
----
+50. Rozpoznawanie tropów
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 121–122.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/050-rozpoznawanie-tropow/
 
 Na wilgotnym piasku lub świeżo narzuconej ziemi zastęp odbija stopy. Każdy oznacza swój ślad, po czym wszyscy obserwują wszystkie ślady przez kilka minut. Ostatecznie jeden harcerz odchodzi na bok, a jeden z pozostałych idzie kilkanaście kroków zostawiając ślady. Po tym śladzie ma pierwszy harcerz poznać, kto przeszedł i umotywować swoje orzeczenie. Z kolei odchodzi drugi itd. Najprostszy to sposób nauki rozróżniania tropów.
 
----
+51. Czytanie tropów
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 122.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/051-czytanie-tropow/
 
 Sztuka wyciągania wniosków z odczytania śladów jest równie ważna, jak i sama umiejętność tropienia. Tropy to dopiero materiał, z którego się buduje, tj. wysnuwa odpowiednie wnioski.
 
@@ -1406,11 +1285,9 @@ lub wykonuje pewne czynności ściśle wedle wskazówek zastępowego. A więc np
 
 Szczególniej dobrze wychodzą takie tropy na śniegu.
 
----
+52. Na tropie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 122–123.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/052-na-tropie/
 
 W warunkach, w jakich żyjemy, tropienie na większą odległość po naturalnych śladach jest najczęściej niemożliwe. Musimy stworzyć tropy sztuczne. Najprostsze to barwne skrawki papieru, rozrzucane wzdłuż drogi marszu. Z początku używa się skrawków więcej w oko wpadających, a więc czerwonych lub żółtych, potem zielonych, niebieskich itp.
 
@@ -1440,11 +1317,9 @@ d) Tropienie można połączyć z inną zabawą, np. z robieniem zasadzek, o czy
 
 Niewolnicy biorą dalej udział w grze (trudno im ją w połowie przerywać) — jedni dalej tropią, drudzy czekają w zasadzce na następny zastęp. Lecz po ukończeniu ćwiczenia okaże się, który zastęp poniósł najmniejsze straty, co może być brane w rachubę przy ocenie.
 
----
+53. Fałszywe tropy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 124–126.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/053-falszywe-tropy/
 
 Można utrudnić tropienie przez kładzenie fałszywych tropów. Mianowicie od właściwego tropu robi się odgałęzienia, znaczone skrawkami papieru tej samej barwy, lecz kończące się w pewnej odległości umówionym znakiem, oznaczającym, że dany trop jest fałszywy (np. dobrze widoczny krzyż zrobiony kredą).
 
@@ -1460,11 +1335,9 @@ Przy tym ćwiczeniu można wysyłać zastęp za zastępem co 15 minut, przy czym
 
 Gdzie odpowiedni teren, można przerabiać opisane ćwiczenia w tropieniu także w ten sposób, że ślady znaczy się żelazami, przyczepionymi do trzewików. Żelazo takie odbija ślad, wybitnie się różniący od zwyczajnych śladów obuwia (kółko, kilka krzyżyków, rysunek ptaka itp.).
 
----
+54. Za chochołami
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 126–128.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/054-za-chocholami/
 
 Dla niejednego jest rzeczą ciekawą dowiedzieć się, czy trop, przez niego założony, został odkryty. Można to połączyć z kładzeniem innego rodzaju tropów. Pręt długości około 30 cm rozszczepia się na jednym końcu, a w szczelinę wsuwa się garść skręconej, zawiązanej na węzeł słomy. Takich prętów robi się np. 50, a 10 harcerzy bierze po 5 patyków, znacząc swe nazwisko lub swój znak w miejscu, gdzie nożem ścięto nieco kory. Teraz rozkłada się tropy, jeden od drugiego o 20—30 kroków, i to albo wbijając pręty w ziemię, albo wieszając ją na drzewach w dosiągalnej ramieniem wysokości. Każdy stara się swój pręt umieścić w miejscu trudnym do odszukania. Zastępowy czuwa nad poprawnym założeniem tropów.
 
@@ -1474,11 +1347,9 @@ Można przy tym dodać prawidło, że nie wolno ominąć żadnego tropu, czyli �
 
 Jeśli zawodniczą ze sobą dwa zastępy, to pierwszy kładzie tropy, a drugi szuka. Zapisuje się czas szukania, a potem zastępy zmieniają rolę.
 
----
+55. Po śniegu za tropem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 128.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/055-po-sniegu-za-tropem/
 
 W zimie, po czystym śniegu 2 lub 3 harcerzy rusza w pole, reszta idzie za śladem w 15—25 minut później. Zbiegi, klucząc po nie bardzo przejrzystym terenie (dość obszernym, lecz o określonych granicach), starają się zmylić tropiących, ażeby zyskać na czasie. Jeżeli bowiem w oznaczonym czasie nie zostaną ujęci, wygrywają. A więc np. rozdzielają się i idą oddzielnie krzyżując niejednokrotnie swe ślady, a potem się łączą — zacierają gałązką ślady za sobą — zmieniają ślad przywiązując np. rzemień do buta — wyzyskują każdy kawałek gruntu, płota czy mostu, gdzie śladów się nie zostawia (wolno to robić na przestrzeni najwyżej 50 kroków) — idą tyłem — wstępują na własne ślady tak, że z trzech pozostaną dwa lub jeden, przy czym może powstać odmienny ślad przez podpieranie się laską itp. — byle tylko opóźnić pościg.
 
@@ -1494,11 +1365,9 @@ A wtedy można rozstrzygnąć rzecz w sposób następujący: tropieni wygrają, 
 
 Grę tę można uprawiać także na nartach.
 
----
+56. Hejże na lisa!
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 129–130.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/056-hejze-na-lisa/
 
 Lis sunie na nartach. Tam, gdzie trafia na więcej śladów nart, rzuca drobne skrawki barwnego papieru. W 15 minut po nim ruszają ogary za jego tropem. Lis kluczy, wreszcie się chowa w kryjówce, skąd dogodna ucieczka. Tam dopadają go ogary, wypłaszają z kryjówki i starają się go osaczyć. Kto go dotknie ręką, ten go zabija.
 
@@ -1506,11 +1375,9 @@ Ważną jest rzeczą umiejętne wybranie trasy dla lisa. Trasa ta powinna prowad
 
 Na lisa wybiera się silniejszego narciarza.
 
----
+57. Szukanie skarbu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 130.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wzrok-spostrzegawczosc/057-szukanie-skarbu/
 
 a) Skarb — to scyzoryk, pudełko zapalek itp. przedmiot, dobrze schowany, który ma zastęp znaleźć według pewnych ukrytych, a kolejno wyszukiwanych wskazówek. Na trop wprowadza się zastęp przez podanie mu pierwszej i jedynej wskazówki. Np.: «Idź
 
@@ -1534,11 +1401,9 @@ b) Skarb, zawierający kartki z nazwiskami wszystkich harcerzy zastępu, wyszuku
 
 poprzednio, na podstawie odnajdowanych kolejno wskazówek, lecz na podstawie więcej lub mniej dokładnego opisu drogi, prowadzącej do niego. Drogę tę musi poprzednio przejść zastępowy i opisać ją na podstawie naocznego widzenia. Np. 500 kroków szosą, na przełaj przez lasek w kierunku Pn Z, miedzą między owsem a koniczyną aż do potoku, lewym brzegiem potoku aż do chaty, przeskok na prawy brzeg i marsz w kierunku Pn W aż do lasu, skrajem lasu aż do przesieku, przesiekiem przez las, marsz na komin fabryczny, a po dojściu do samotnego dębu, 25 kroków w kierunku Pn itd., aż dojdzie się do skarbu. Kto dojdzie, zabiera swoją kartkę i przynosi na miejsce zbiórki. Miejsce to jest z góry wyznaczone, łatwe do spostrzeżenia, a leży niedaleko skarbu. Kto kartkę przyniesie w przepisanym czasie?
 
----
+58. Po nocnej rosie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 130–133.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/058-po-nocnej-rosie/
 
 W cichy, pogodny wieczór zbiera się zastęp harcerski na małym wzgórzu. Każdy w najzupełniejszej ciszy wytęża słuch, ażeby uchwycić wszystkie zewsząd dochodzące szmery i odgłosy oraz ustalić ich pochodzenie. A jest ich mnóstwo i różnorakich. To głos ptaka lub szczekanie psa, to chód człowieka, turkot wozu, szum drzew, szelest liści spadających, plusk potoku, odgłos rozmowy itp. Wszyscy łowią je pilnie. Nagle pada cicho nazwisko jednego z harcerzy. Zapytany odpowiada dwoma słowami i wskazuje ręką, skąd odgłos przychodzi. Inni milczą, o ile się z jego zdaniem zgadzają, w przeciwnym razie jak najkrócej prostują omyłkę. Za chwilę pada inne nazwisko itd.
 
@@ -1549,11 +1414,9 @@ Po skończeniu ćwiczenia sprawdza się, kto najmniej zrobił omyłek. Ćwiczeni
 Można także zrobić próbę słuchania przez przyłożenie
 ucha do ziemi (w pogodnę, suche dni).
 
----
+59. Kocim chodem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 135–136.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/059-kocim-chodem/
 
 Jednemu harcerzowi zawiązuje się szczelnie oczy,
 a opodal niego, w oddaleniu około 10 kroków, wbija
@@ -1572,29 +1435,23 @@ Jeżeli jest więcej grających, można polecić podkradanie się kilku równocz
 
 Do ćwiczenia nadaje się tak dobrze grunt gładki, jak i pokryty gałązkami, liśćmi, kamykami itp.; — można iść, czołgać się na kolanach lub pełzać; można też określać czas, w jakim należy podejść do chorągiewki.
 
----
+60. Jak wąż w trawie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 136–137.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/060-jak-waz-w-trawie/
 
 Część harcerzy siedzi na ziemi z zawiązanymi oczami, tworząc koło, jeden od drugiego w odstępie 6—10 kroków. W środku koła kładzie się sprzęt harcerski: kapelusze, laski, łopatki, manierki itp. Reszta ma za zadanie, stąpając, czołgając się lub pełzając, wkrąść się do środka koła i w ten sam sposób wynieść stamtąd jeden z leżących przedmiotów. Powinno się przekradać pojedynczo a nie gromadnie, gdyż jeden niezręczny w środku koła może zdradzić wszystkich. Wartownikom wolno wskazywać na podejrzany szmer u swego boku lub w środku koła, a zastępowy sprawdza słuszność spostrzeżenia i odkrytego usuwa. Punkt otrzymuje, kto spełni zadanie. Potem następuje zmiana ról.
 
 Ażeby zabawa szła składnie, podkradanie odbywa się na znak zastępowego, który raz podniesieniem ręki wstrzymuje wysłanego na kilka chwil, to znów wskazuje na innego itp. tak, by w środku koła znajdował się zawsze tylko jeden harcerz. W razie odkrycia zastępowy woła: «przerwa», podczas której wszyscy pozostają na swych miejscach, a odkryty zostaje usunięty.
 
----
+61. Za zegarkiem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 137–138.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/061-za-zegarkiem/
 
 Między dwoma drzewami rozpina się sznurek, a na nim zawiesza zegarek. Jednemu harcerzowi zawiązuje się oczy, a potem podprowadza się go w pobliże zegarka. Reszta go otacza i nie wypuszcza z koła w czasie zabawy. Kierując się słuchem, ma środkowy znaleźć zegarek.
 
----
+62. Kto bliżej?
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 138.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/062-kto-blizej/
 
 Do wartownika, stojącego na wzgórzu dobrze widzialnym mimo wieczora, podkradają się ze wszyst-
 
@@ -1612,11 +1469,9 @@ Jeżeli zawodniczą dwa zastępy, wystawia wartownika zastęp przeciwny, a potem
 
 Dobrym urozmaiceniem tej gry będzie wręczenie wartownikowi latarki elektrycznej, którą oświetlać będzie teren gry. Wtedy oznacza się czas podkradania np. na 15—20 minut, po czym następuje sygnał na zakończenie. Każdy pozostaje na swym miejscu, stwierdza się liczbę odkrytych oraz kto podkradł się najbliżej.
 
----
+63. Za gwizdem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 138–139.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/063-za-gwizdem/
 
 Gdy się dobrze ściemni, jeden harcerz oddala się od zastępu i klucząc chowa się w miejscu, nikomu niewiadomym. Stamtąd raz gwiżdże. Reszta stojąc w grupce orientuje się, skąd gwizd doszedł i z jakiej odległości, i każdy rusza oddzielnie w ustalonym przez siebie kierunku, po czym staje w miejscu, które według niego jest najbliższe schowanego (można również zatknąć gałązkę w tym punkcie na dowód swej bytności i powrócić). Teraz trzykrotny gwizd zastępowego wzywa ukrytego do ukazania się, a następnie ustala się, kto najbliżej do niego podszedł.
 
@@ -1624,21 +1479,17 @@ Pewną odmianę tej zabawy przedstawia schowanie się jednego harcerza, który o
 
 Może być i kilku ukrytych, każdy z gwizdkiem o innej tonacji. Mogą przy tym wszyscy szukać wszystkich zbiegów albo każda grupa tylko swojego zbiega.
 
----
+64. Pościg w ciemności
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 139–140.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/064-poscig-w-ciemnosci/
 
 Na ograniczonej przestrzeni, oczywiście, nie otwartej, ma się ująć harcerza, który co minutę raz gwiżdże, raz zapala zapalkę na przeciąg 5 sekund. Pościg kieruje się więc i wzrokiem, i słuchem. Jeżeli w oznaczonym czasie zbiega się nie ujmie, inny obejmuje jego rolę.
 
 Ustalić trzeba znak na zbiórkę i miejsce zbiórki.
 
----
+65. Podsłuchy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 140.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/sluch/065-podsluchy/
 
 Zastęp harcerski leży w jednej linii na ziemi, harcerz od harcerza w oddaleniu 15 kroków. W pośrodku zastępowy. Naprzeciw, w oddaleniu 20—25 kroków, leży w ten sam sposób drugi zastęp. Zastępowy podaje sąsiadowi z prawej i lewej strony zwykłym głosem jedno zdanie, np.: «Krzyż na kaplicy, pod laskiem». Ci podają je dalej, aż dojdzie do skrzydeł. Przeciwny zaś zastęp podsłuchuje, a każdy harcerz tego zastępu notuje, co usłyszał.
 
@@ -1646,11 +1497,9 @@ O ile więc zdanie podano bez omyłki aż do skrzydła, każdy harcerz, który j
 
 Następnie zmieniają zastępy role, a wygrywa zastęp, który zdobył większą liczbę punktów. Odległość między harcerzami i między zastępami można zmniejszać lub zwiększać, zależnie od wprawy grających.
 
----
+66. Nauka krycia się
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 140–141.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/066-nauka-krycia-sie/
 
 Na przestrzeni 1—2 km chowają się harcerze po obu stronach drogi w oddaleniu najwyżej 50 kroków od niej. Każdy dla lepszego ukrycia się wyzyskuje załamania gruntu, kamienie, krzaki itp. Po 10 minutach idzie drogą zastępowy, a jeśli kogo odkryje, daje mu znak do powstania i przyłączenia się do niego.
 
@@ -1660,21 +1509,17 @@ Jeżeli zastępowy pó przejściu drogi nie znalazł wszystkich, to przy powrotn
 
 Podczas śledzenia nie wolno schodzić z drogi.
 
----
+67. W chowanego
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 145–146.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/067-w-chowanego/
 
 Tę samą, co poprzednio, cechę ma ćwiczenie, w którym jeden się chowa, a reszta go szuka, albo chowają się wszyscy z zastępu białych, a szukają czerwoni. Jedna partia ma wybitne odznaki. W tym celu należy dokładnie oznaczyć granice przestrzeni, gdzie wolno się ukryć (na mapie lub przez pokazanie granic z punktu wzniesionego nad okolicą lub przez ich częściowe obejście), a nadto czas trwania ćwiczenia. Przestrzeń ta może wynosić nawet kilka km² a czas ćwiczenia — kilka godzin. Również należy ustalić, ilu odnalezionych w danym czasie stanowi o wygranej. Niewolnika bierze się przez dotknięcie ręką (ew. przez obwołanie z odległości 15—20 kroków).
 
 Może przy tym obowiązywać prawidło, że raz wybranej kryjówki nie wolno zmieniać albo też, że w czasie niebezpieczeństwa można jedną opuścić dla ukrycia się w drugiej. Po skończeniu ćwiczenia nieodkryci zdają sprawę, kogo widzieli w pobliżu swej kryjówki.
 
----
+68. Nauka podchodzenia
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 146.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/068-nauka-podchodzenia/
 
 a) Teren obfituje w różne drobne osłony: nierówności gruntu, krzaki, kamienie itp. Zastępowy stoi w pośrodku, wszyscy rozchodzą się w różne strony na odległość 500 kroków i przypadają do ziemi, kryjąc się poza osłonami. Na dany znak podchodzą harcerze coraz bliżej do zastępowego, ile możliwości niepostrzeżenie i tworząc jak najmniejsze cele (a więc nisko przy ziemi i wyzyskując nierówności gruntu) i przez cały czas nie spuszczają go z oczu.
 
@@ -1688,11 +1533,9 @@ b) Ćwiczenie nieco odmienne od poprzedniego. Teren taki sam, harcerze w oddalen
 
 Korzysta z tego każdy podkradający się i gdy tylko wartownik nie patrzy w jego stronę, szybko przesuwa się od zasłony do zasłony tak, ażeby już być ukrytym, gdy ku niemu zwróci się wzrok wartownika. Kogo wartownik ujrzy w czasie ruchu lub kto, nie zdążywszy na czas się ukryć, wpadnie mu w oczy na odkrytym terenie, temu każe powstać. Kto podejdzie najbliżej?
 
----
+69. Krytym szlakiem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 147–148.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/069-krytym-szlakiem/
 
 Z przeciwnych stron, z oddalenia 2—4 km, podchodzą ku sobie dwa zastępy harcerskie. Obydwa wyruszają o tym samym czasie. Droga jest tak wybrana, że muszą się one spotkać; wyznacza się mianowicie miejsce, do którego każdy zastęp ma dotrzeć, i 2 punkty, które ma minąć.
 
@@ -1706,11 +1549,9 @@ W czasie tego podchodzenia wolno używać wszelkich podstępów: wdrapywania si�
 
 Po skończeniu ćwiczenia powtarza się je, puszczając zastępy w przeciwnych kierunkach. Jeżeli określa się czas, w którym zastępy mają dojść do celu, to powinien on być długi, ażeby umożliwić wyzyskanie wszystkich warunków sprzyjających podchodzeniu.
 
----
+70. Rozsypka
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 148–150.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/070-rozsypka/
 
 a) Po naznaczeniu miejsca zbiórki w razie rozsypki idzie zastęp na zwiady, wyzyskując teren dla marszu w ukryciu. Nagle — na gwizd zastępowego następuje rozsypka. Każdy co tchu znika z oczu. Zastępowy podąża szybko na miejsce zbiórki i stamtąd śledzi, jak i kiedy dojdą tam harcerze, wyzyskując zasłony i nierówności terenu dla dojścia w ukryciu. Kto rzecz tę najsprawniej wykona? Potem ocena sprawności.
 
@@ -1718,11 +1559,9 @@ b) Zastęp białych idzie dokładnie wyznaczoną drogą, mając w pewnym miejscu
 
 Po zebraniu się — omówienie przygody i wskazanie na popełnione błędy.
 
----
+71. Po wieloboku
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 150.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/071-po-wieloboku/
 
 Drogą, tworzącą zamknięty wielobok, idzie zastęp harcerski, ażeby, przeszedłszy ją w całości, dojść niepostrzeżenie do punktu wyjścia. Droga ma 3—4 km, powinno się ją przejść w czasie 1½—2 godzin. Zastęp wie, że w czasie marszu napotka nieprzyjaciela, że go ma bez zwrócenia na siebie uwagi wyminąć, a sam dokładnie obserwować. Wolno zbaczać z wytkniętej drogi, lecz nie więcej jak na 30 kroków w bok. Każdy, kto niepostrzeżenie minął przeciwnika, ma zanotować, kto nim był oraz gdzie i w jakich warunkach go napotkał. Jeżeli obaj przeciwnicy spostrzegą się wzajemnie, wówczas mają się cofnąć tak daleko, aż sobie znikną z oczu. Każdy harcerz przekrada się oddzielnie, o ile zastępowy nie wydał innego polecenia.
 
@@ -1730,27 +1569,21 @@ Drugi zastęp zostaje wysłany tą samą drogą w stronę przeciwną, lecz zast�
 
 Harcerze obu zastępów, którzy dojdą do celu w określonym czasie, przedstawiają kierownikowi swe notatki, z których się okaże, czy komu udało się przekraść niepostrzeżenie i obserwować nieprzyjaciela.
 
----
+72. Trop w trop za wrogiem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 151.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/072-trop-w-trop-za-wrogiem/
 
 Zastęp zdąża do celu, oddalonego o godzinę marszu, idąc ściśle wyznaczoną drogą i mając kilka zadań do spełnienia podczas marszu i to w oznaczonych miejscach, np. dwa postoje, mierzenie szerokości rzeki, sygnalizowanie semaforem z 2 pagórków itp. U celu ma rozbić obóz. Nie wie jednak, że drugi zastęp ma za zadanie go śledzić a nie zdradzić przy tym swej bytności. Czy drugi zastęp potrafi dojść do celu niezauważony i zobaczyć rozbijanie obozu i czy zdoła podać przy tym dokładnie, jakie czynności wykonał w czasie marszu pierwszy zastęp — a pierwszy czy spostrzeże, że jest śledzony, a jeśli tak, czy potrafi ujść oczu tropiciela, zmylić pościg i niepostrzeżenie rozbić obóz?
 
----
+73. Mylenie pogoni
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 151–152.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/073-mylenie-pogoni/
 
 U celu, oddalonego o godzinę drogi od punktu wyjścia, zostaje przez umyślnego zatknięta chorągiew w dość widocznym miejscu. Tam zdąża zastęp białych, a zastęp czerwonych idzie jego tropem. Gdzie zatknięto chorągiew, wiedzą tylko biali. Idzie o to, ażeby ujść oka prześladowców albo zmylić pogon tak, aby i celu nie zdradzić, i niepostrzeżenie dotrzeć do chorągwi. Jak to zrobić, kiedy oba zastępy wyruszają z tego samego miejsca? Jako obowiązujące prawidło przyjmuje się, że czerwonemu, którego biały obwoła, nie wolno dalej podążać, aż dopiero wtedy, gdy go biały straci z oczu. I teraz pole do całego szeregu forteli. Biali mogą się ukryć i dać minąć czerwonym, a potem cichaczem zdążać inną drogą do celu; mogą się podzielić na dwie lub trzy części, przy czym jedna lub dwie części starają się przeciwnika sprowadzić z właściwego tropu, a pozostali korzystając z tego śpieszą do chorągwi; mogą się rozsypać naznaczając sobie miejsce zbiórki z tym, że komu zbyt gorąco, ten tam się nie uda, a raczej wroga na manowce sprowadzi itd. Ostatecznie wygrywają biali, o ile przynajmniej połowa wraz ze swym komendantem dotrze niepostrzeżenie do chorągwi, wyrwie ją i ukryje, a potem, idąc na spotkanie czerwonych, im ją ukaże — czerwoni natomiast, o ile nie dadzą się w błąd wprowadzić i potrafią podać, gdzie tkwiła chorągiew i jak wyglądała. (Trzeba przeto chorągiew odpowiednio zmienić, dodając np. wstęgę, wiechę z liści itp.).
 
----
+74. Badanie (rozpoznawanie) terenu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 152–153.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/074-badanie-rozpoznawanie-terenu/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1780,11 +1613,9 @@ renu na obóz, na zasadzkę itd. (Odnośne podręczniki podają dokładnie, na j
 
 c) W końcu przychodzą ćwiczenia w rekognosowaniu terenu, w czasie których zastęp stanowi ochronę rysownika. To zadanie zastępu wybija się na pierwszy plan szczególnie wtedy, gdy badający nie pozostaje w jednym miejscu, lecz porusza się po całym badanym terenie. Wtedy obowiązkiem zastępu jest strzec go przez cały czas przed niebezpieczeństwem. Żeby zaś stworzyć odpowiednie po temu warunki, rzuca się nieprzyjacielski zastęp w okolicę badanego terenu. Rozkaz dla niego brzmi np.: «W okolicy X kręci się zastęp, który prawdopodobnie rekognoskuje teren. Zbadać, co robi i uniemożliwić mu zadanie». Teraz z prostego badania terenu wyniknie więcej skomplikowane ćwiczenie. Zastęp białych, który czuwa nad badającym, chowa się przed czerwonymi, prowadzi dalej badanie, gdy niebezpieczeństwo minie, a nie wdaje się w utarczkę, bo przede wszystkim idzie o zbadanie terenu. Stara się, jednym słowem, nie zdradzić swej obecności, porozumiewając się w cichości znakami; a jeśli wróg znajdzie się na jego tropie, usiłuje go zmylić i odprowadzić. Czerwony stara się też wypełnić swój rozkaz — jeden śledzi, drugi się kryje, ten zaś wygrywa, kto w oznaczonym czasie spełni polecane zadanie.
 
----
+75. Pod biwak
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 153–155.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/075-pod-biwak/
 
 Na wyznaczonym miejscu biwaku zastęp białych. Wokół 4—5 straży z pojedynczych harcerzy, w odległości kilkudziesięciu kroków od biwaku. Teren mało przejrzysty, umożliwiający przekradanie się.
 
@@ -1798,11 +1629,9 @@ Po skończonej grze następuje ocena, kto przyniósł najlepszy meldunek.
 
 Jeżeli mają być przy tym zawody między białymi a czerwonymi, to następuje zmiana ról, a zwycięstwo przyzna się tej stronie, która mniej ludzi straciła, o ile nb. przyniosła dobry meldunek. W przeciwnym razie wygrywa druga strona, bo w tym wypadku dobry meldunek jest ważniejszy.
 
----
+76. Szkic placówek
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 155–156.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/076-szkic-placowek/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1810,11 +1639,9 @@ Półkolem stoją placówki białych, jedna od drugiej w odstępie 100—200 kro
 
 Oznacza się długość czasu, przeznaczonego na ćwiczenie.
 
----
+77. Napad na biwak
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 156–157.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/077-napad-na-biwak/
 
 a) Zastęp białych otrzymuje rozkaz nagłego napadu na biwakujący zastęp czerwonych. Jeżeli ćwiczenie to nie pozostaje w pewnej łączności z innym ćwiczeniem (np. marszu «trop w trop za wrogiem» l. 72), czyli biali nie wiedzą, gdzie są czerwoni, kierownik wskazuje im dość obszerny odcinek terenu, w którego ramach znajduje się zastęp czerwonych.
 
@@ -1846,11 +1673,9 @@ Oczywiście muszą być bezstronni, którzy stwierdzają, czy sygnał do napadu 
 
 Ponieważ z oddalenia trudno sprawdzić, z jaką grupą ma się do czynienia, muszą czerwoni w razie napadu białych wznieść chorągiewkę i to czerwoną, jeżeli to jest jeden zastęp, a np. żółtą, jeżeli jest tylko pół zastępu.
 
----
+78. Wycofanie się z zagrożonego punktu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 157–159.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/078-wycofanie-sie-z-zagrozonego-punktu/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1866,11 +1691,9 @@ Teren ćwiczenia musi być ograniczony a czas określony. Musi być też wskazan
 
 Jeżeli ćwiczenia nie robi się wieczorem, tylko za dnia, należy je białym ułatwić, a przede wszystkim przeprowadzić je w terenie mało przejrzystym o różnym ukształtowaniu i różnym poszyciu.
 
----
+79. Po odcięciu powrotu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 159–161.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/079-po-odcieciu-powrotu/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1884,11 +1707,9 @@ Biorąc w rachubę drogę marszu, rozsypkę, zbiórkę i ostateczny powrót, ła
 
 Jak zawsze, tak i tu trzeba dokładnie oznaczyć czas odmarszu obu zastępów, który nie musi być ten sam.
 
----
+80. Zasadzka
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 161–162.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/080-zasadzka/
 
 Zastęp nie powinien, ile możności, wracać tą drogą, którą szedł na wywiady. To jedna z zasad prowadzenia wywiadów. Dlaczego? Odpowiedź da następujące ćwiczenie.
 
@@ -1906,11 +1727,9 @@ Zwykle daje się takie prawidło spotkania, że zasadzka się nie udała, jeżel
 
 Unikać przy tym należy walki wręcz, polegającej na zrywaniu «włóczki bojowej», gdyż powstaje bezładna szarpanina i zamęt, w którym ponadto trudno rozstrzygnąć, kto zwyciężył.
 
----
+81. Przekradanie się gońców
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 162–164.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/081-przekradanie-sie-goncow/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1922,11 +1741,9 @@ Kierownik tymczasem, biorąc w rachubę oddalenie kładki i czas, potrzebny na j
 
 Teren nie powinien być rozległy, ma mieć określone granice boczne; zastępy mają łowić gońców, nie wolno im natomiast obsadzać punktu X. Ustala się przy tym warunki brania do niewoli i zmuszania do cofnięcia się według ogólnych prawideł spotkania.
 
----
+82. Między placówki
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 164–165.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/082-miedzy-placowki/
 
 a) Przed wsią stoją wieczorem 3 placówki po 3—4 ludzi, w odstępie 100—300 kroków (wielkość odstępu zależy od jakości terenu między placówkami i od stopnia ciemności). Placówki są oznaczone latarkami, miejsc zmieniać im nie wolno — przy każdej stoi sędzia.
 
@@ -1950,11 +1767,9 @@ Gry polegające na przekradaniu się, mogą być oczywiście również i za dnia
 
 Można przy tym zezwalać niekiedy na użycie wszelkich forteli (np. przebierania się), które by mogły ułatwić przesunięcie się między placówkami.
 
----
+83. Przez trzy linie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 165–167.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/083-przez-trzy-linie/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -1972,11 +1787,9 @@ Rys. 39.
 
 Zwyciężają przekradający się, jeżeli po upływie oznaczonego czasu (1—2 godzin) na każdych 10 najmniej 2 znajdzie się poza granicą, tj. przy latarni.
 
----
+84. Oblężenie twierdzy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 167–168.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/084-oblezenie-twierdzy/
 
 Twierdza, to wał ze śniegu, może półkolisty, może zamknięty w koło — może to być bity mur ze śniegu, a mogą w nim być strzelnice. W twierdzy siedzą biali mając stos amunicji — kul śnieżnych.
 
@@ -1986,11 +1799,9 @@ Zaczyna się walka. Kto z napastników zostanie dwukrotnie (trzykrotnie) trafion
 
 Jeżeli twierdza nie jest kolista, wolno ją atakować tylko z przodu. Dopuszczalne jest zawieszenie broni (odpowiedni znak i obustronna zgoda) dla odpoczynku, lepienia kul i naprawy twierdzy.
 
----
+85. Po chorągiewki
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 168.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/085-po-choragiewki/
 
 Teren ćwiczenia nierówny, pełen drzew, krzaków itp., rozdzielony jest wyraźną naturalną granicą, np. drogą, ścieżką, szeregiem drzew itp.; należy również oznaczyć jego naturalne granice boczne (których w czasie ćwiczenia nie wolno przekraczać). Rzadko się to jednak udaje. Zwykle przeto zajdzie potrzeba wytyczenia chorągiewkami linii dzielącej teren, przy czym skrajne chorągwie oznaczać będą jego boczne granice.
 
@@ -2024,11 +1835,9 @@ Po każdej stronie jest sędzia, który rozstrzyga wątpliwości. Jest pożądan
 
 Chorągiewki nie powinny być zakryte przed nieprzyjacielem. Robi się to jednak (wbijając je za krzakiem, nie w gąszczu), gdy harcerze zdobyli już dostateczną wprawę w grze.
 
----
+86. W poszukiwaniu listu
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 169–172.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/086-w-poszukiwaniu-listu/
 
 W lesie lub w terenie, który ma łasek, dużo rozrzuconych drzew, grunt zarosły krzakami, wyrwy itp., gdzie więc łatwo się ukryć i podchodzić niepostrzeżenie, chowa kierownik list, znacząc miejsce schowania w widoczny sposób.
 
@@ -2048,11 +1857,9 @@ Ostatecznie ktoś odnalazł schowek listu. I wtedy albo go zabiera, unikając ws
 
 Nawet po zabraniu listu nie wolno niszczyć znaków, zrobionych przez kierownika.
 
----
+87. Przez granicę
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 172–174.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/087-przez-granice/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2090,11 +1897,9 @@ W tyle, poza placówkami tkwi chorągiew, gdzie mają się zbierać ci, którym 
 
 Do niewoli mogą brać tylko strażnicy (zerwanie włóczki, obwołanie itp. — p. cz. ogólna: prawidła spotkania). Wygrywają czerwoni, jeżeli dotrą do chorągwi w oznaczonej liczbie.
 
----
+88. Z matni
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 174–177.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/088-z-matni/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2122,11 +1927,9 @@ Szukający chorągwi muszą mieć specjalne odznaki, dla każdego zastępu inne.
 
 Granica wokół schowka może być bliższa lub dalsza od schowka, zależnie od sprawności harcerzy.
 
----
+89. Przerwanie linii kolejowej
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 177–179.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/089-przerwanie-linii-kolejowej/
 
 Droga — to linia kolejowa, którą zastęp harcerski ma przerwać. Ćwiczenie odbywa się wieczorem.
 
@@ -2148,11 +1951,9 @@ Linia kolejowa powinna być w stosunku do liczby harcerzy odpowiednio długa tak
 
 Czas gry powinien być dość długi.
 
----
+90. Lotnik
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 179–181.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/090-lotnik/
 
 W lesie spadł lotnik i leży bez pomocy. Nie wiadomo, gdzie spadł i do której należy partii. Wiadomość o tym otrzymują równocześnie biali i czerwoni, obozujący po obu stronach lasu w oddaleniu 1—3 km od siebie. Obie partie ruszają o tym samym czasie na poszukiwanie, ażeby znaleźć lotnika i po stwierdzeniu, do której partii należy, albo wziąć go do niewoli, albo obronić przed nieprzyjacielem i uprowadzić do swego obozu.
 
@@ -2168,11 +1969,9 @@ Ponieważ przy tym ćwiczeniu przychodzi często do spotkania tak pojedynczych h
 
 W ćwiczeniu może brać udział dowolna liczba harcerzy, po lesie powinni krążyć bezstronni z białą opaską na czapkach, którzy rozstrzygają powstające wątpliwości.
 
----
+91. Szpiedzy w obozie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 181–183.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/091-szpiedzy-w-obozie/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2194,11 +1993,9 @@ W obozie powinny się odbywać różne czynności obozowe, nakazane przez kierow
 
 Dodać należy, że zwiadowcy, który się przekradł przez straże, nie wolno ścigać w obozie, straż może jedynie dać znać gwizdkiem o niebezpieczeństwie.
 
----
+92. Zbóje i żandarmi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 183–186.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/092-zboje-i-zandarmi/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2214,11 +2011,9 @@ Teren ćwiczenia winien być obszerny i mieć granice ustalone. Powinien dalej p
 
 Ponieważ zbójów wydziela się z zastępów po ich rozejściu się, przeto żaden zastęp nie zna wszystkich zbójów. Na tę ważną okoliczność powinien kierownik zwrócić uwagę.
 
----
+93. Kupiec z towarami
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 186–187.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/093-kupiec-z-towarami/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2234,11 +2029,9 @@ Kupcowi (który ma opaskę na ramieniu) i jego towarzyszom (nie noszącym odznak
 
 Przestrzeń, na której odbywa się ćwiczenie, a której granic przekraczać nie wolno — musi być oznaczona.
 
----
+94. Poczta rozstawna
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 187–189.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/094-poczta-rozstawna/
 
 Przy wielu ćwiczeniach urządza się pocztę rozstawną dla szybkiego przesłania wiadomości, niby to potrafił zrobić jeden goniec. Harcerzy rozstawia się w jednym długim rzędzie co 50—150 kroków, a kartka, wręczona ostatniemu, przechodzi kolejno z rąk do rąk, aż dojdzie do miejsca odbioru. Na kartce znaczy się szybkość przesyłki jednym, dwoma lub trzema krzyżykami. Jeden (X) oznacza marsz żywym krokiem, dwa (XX) zwyczajny bieg, trzy (XXX) bieg szybki.
 
@@ -2250,11 +2043,9 @@ Zwiadowcy, którzy pełnią służbę przed linią poczty, muszą zawsze wiedzie
 
 Depesza może być również podawana ustnie. Wtedy mamy także ćwiczenie w dobrym przejmowaniu meldunku.
 
----
+95. Napad na rozstawną pocztę
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 189–190.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/095-napad-na-rozstawna-poczte/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2280,11 +2071,9 @@ Te wszystkie trudności łatwiej mogą biali usunąć, jeżeli na stacjach zosta
 
 Gońca bierze się do niewoli przez zatrzymanie go słowem: «Stój!» z oddalenia 10 (15) kroków (można też zezwolić na bezpośrednie ujęcie przez zerwanie odznaki z ramienia, obie bowiem strony mają odznaki). Biali wygrywają, jeśli w oznaczonym czasie przeniosą do pierwszego miejsca zbiórki $\frac{2}{3}$ wysłanych depesz. Liczbę ich z góry się ustala. Depeszy nie wolno gońcowi niszczyć ani odmawiać jej wydania.
 
----
+96. Przerwanie linii telegraficznej
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 190–193.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/096-przerwanie-linii-telegraficznej/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2322,11 +2111,9 @@ Na terenie poza drogą cofają się czerwoni przed białymi lub odwrotnie: czerw
 
 Oczywiście harcerz bez opaski nie bierze udziału w dalszym ćwiczeniu. Ćwiczenie przy sprycie i pewnym wyrobieniu grających może iść bardzo składnie i rozwijać się w sposób zajmujący.
 
----
+97. Kurier
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 193–196.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/097-kurier/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2342,11 +2129,9 @@ Można także utrudnić ćwiczenie białym przez to, że kurierowi, niosącemu d
 
 Przy ćwiczeniu obowiązują prawidła spotkań z nieprzyjacielem, ułożone na podstawie ogólnych przepisów.
 
----
+98. Dwa hasła
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 196–197.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/098-dwa-hasla/
 
 Ku leśnej polanie, leżącej w pośrodku terenu, na którym odbywa się ćwiczenie, skradają się harcerze rozstawieni pojedynczo wokół:
 
@@ -2364,11 +2149,9 @@ Takich forteli, jak powyższy, może być mnóstwo. Z tego jednego przykładu mo
 
 Z początku trudno o spotkanie, ale im bliżej podchodzi się do polany, tym o nie łatwiej. Cóż, kiedy nikt nie wie, komu ufać, a kogo się strzec należy, czy lepiej wejść na polanę (kto na nią raz wejdzie, temu nie wolno jej opuścić), czy też jeszcze próbować szczęścia, ażeby przechylić szalę zwycięstwa na stronę własnej partii. A brzeg polany może być także obsadzony i nagle może paść pytanie o hasło i beznadziejne zdemaskowanie się! Ostatecznie o oznaczonej godzinie na sygnał do zbiórki wszyscy wchodzą na polanę i po zdemaskowaniu się obliczają liczbę zabitych. Jedna strona zwyciężyła. Dodać jeszcze należy, że raz zerwanej opaski nie wolno z powrotem zawiązywać, choćby ją zerwano przez pomyłkę.
 
----
+99. Transport
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 197–200.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/099-transport/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2398,11 +2181,9 @@ Przy tym ćwiczeniu wymagać trzeba od harcerzy szczególnie dyscypliny. Przycho
 
 Można także zmienić nieco podane zasady. I tak np. po zdobyciu wózka odpada z ćwiczenia pobity zastęp, — albo cel marszu jest znany tylko zastępowi z transportem, który, o ile mu wózek odebrano, podaje go zwycięzcy, a sam odpada, — albo musi się doprowadzić wózek w określonym czasie itp.
 
----
+100. Obóz w lesie
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 200–202.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/100-oboz-w-lesie/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2428,11 +2209,9 @@ Wszystko odbywa się po cichu; szczególnie czerwone patrole starają się iść
 
 O danej godzinie kończy się ćwiczenie na umówiony sygnał. Wyśledzenie obozu lub niedopuszczenie do tego stanowi zwycięstwo.
 
----
+101. Wymijanie wroga
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 203–204.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/101-wymijanie-wroga/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2454,11 +2233,9 @@ Biali, natknąwszy się na czerwonych, również nie powinni dać się odwieść
 
 Czy obydwa zastępy wszystko to wykonają? Czy raczej nie rozpocznie się gonitwa z zapomnieniem o właściwym zadaniu, które przede wszystkim należy spełnić? Sposób postępowania obu partyj oceni kierownik i tej przyzna pierwszeństwo, która zorientowawszy się w zmienionej sytuacji wybrała najlepszy sposób postępowania.
 
----
+102. Bez przeciwnika
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 204–206.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/102-bez-przeciwnika/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2480,11 +2257,9 @@ Może też zdarzyć się, że placówka czy patrol spostrzeże podchodzącego i 
 
 Wszyscy mają włóczki jednej barwy. Zastępy stróżujące trzeba utrzymywać w nieświadomości, czy i dokąd poszedł zastęp pierwszy i jakiej jest barwy.
 
----
+103. Z wrogiem za plecami
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 206–208.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/103-z-wrogiem-za-plecami/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2500,11 +2275,9 @@ Biorąc w rachubę zachowanie się obu stron i to, że czerwoni mają łatwiejsz
 
 W A i B odbierają raporty wyznaczeni bezstronni harcerze, stojąc przy zatkniętej chorągiewce.
 
----
+104. W nieświadomości niebezpieczeństwa
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 208–210.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/104-w-nieswiadomosci-niebezpieczenstwa/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2534,11 +2307,9 @@ Przed ćwiczeniem ustala się prawidła spotkania, nakazując czy to zrywanie w�
 
 Teren powinien być nierówny i nieprzejrzysty, co jednak mniej jest potrzebne, jeżeli ćwiczenie odbywa się wieczorem.
 
----
+105. Między młotem a kowadłem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 210–212.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/105-miedzy-mlotem-a-kowadlem/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2566,11 +2337,9 @@ Odcinek drogi ma 2—3 km długości. Przy napadzie z zasadzki obowiązują prze
 
 Tak przy tym, jak i przy każdym innym ćwiczeniu może kierownik zaniechać wszelkich bliższych objaśnień, jeżeli harcerze są wyrobieni, a zależy mu na tym, żeby sami oceniali sytuację i samodzielnie powzięli decyzję; może także iść z objaśnieniami jeszcze dalej, niż w ćwiczeniu podano.
 
----
+106. Trudny wywiad
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 212–214.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/106-trudny-wywiad/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2598,11 +2367,9 @@ Jeńca bierze się przez obwołanie go z oddalenia 10—15 kroków. Przy większ
 
 Jeżeli czerwony zwiadowca przedrze się przez pierwszą linię i to zostanie spostrzeżone, tym pilniej muszą patrole czuwać nad jego powrotem, ażeby jeżeli już nie uda się wziąć go do niewoli lub zawrócić, przynajmniej opóźnić jego powrót. Czerwoni bowiem wygrają, jeżeli w oznaczonym czasie dadzą dokładny obraz sposobu strzeżenia linii przez białych i miejsca postoju ich oddziałów. W przeciwnym razie wygrywają biali.
 
----
+107. Na tyłach wroga
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 214–216.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/zwiady/107-na-tylach-wroga/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2634,11 +2401,9 @@ A czy nie może się zdarzyć, że nikt niczego nie zauważy, a patrol doniesie,
 
 Rolę czerwonych może pełnić tylko wyrobiony zastęp harcerski. Przed ćwiczeniem należy ustalić warunki spotkania na podstawie podanych już przepisów.
 
----
+108. Połączenie sprzymierzonych
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 217–218.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/108-polaczenie-sprzymierzonych/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2680,11 +2445,9 @@ w tyle za białymi. Odpada wtedy pierwsza faza opisanego ćwiczenia. W tym wypad
 Jakąkolwiek jednak formę wybierzemy, wszystkie prawidła muszą być zawsze jak najdokładniej
 określone, gdyż ćwiczenie może się bardzo skomplikować. Zawsze też musi być dostateczna liczba bezstronnych dla rozstrzygania ew. sporów i wyjaśniania wątpliwości.
 
----
+109. Przeszkody
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 219–224.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/109-przeszkody/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2714,11 +2477,9 @@ Zadanie czerwonych będzie o wiele trudniejsze, jeżeli białym wyznaczy się ty
 
 Na początku ćwiczenia nie umieszcza się obu partyj na przeciwnych krańcach terenu, przeznaczonego na ćwiczenie. Biali stoją w miejscu wymarszu, a naprzeciw w niewielkiej stosunkowo od nich odległości, czerwoni, bo szkoda czasu na niepotrzebny marsz ku sobie.
 
----
+110. Ku chorągiewce
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 224–226.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/110-ku-choragiewce/
 
 Półkolem rozstawiają biali placówki. Jest ich co najmniej cztery, a każda składa się z kilku ludzi. Znajdują się w dobrym ukryciu a jeśli teren przed którą nieprzejrzysty, to ta wysuwa przed siebie czujki z 2 ludzi. Między placówkami krążą drobne patrole tam i z powrotem, co jeszcze więcej utrudnia przemknięcie się do chorągwi, wbitej o kilkaset kroków w tyle.
 
@@ -2738,11 +2499,9 @@ Placówki stoją w oddaleniu 200—400 kroków od siebie. Jeżeli jest mniej har
 
 Jeżeli w oznaczonym czasie stanie przy chorągiewce wyznaczona liczba czerwonych, to ci wygrywają.
 
----
+111. Zniszczenie baterii
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 226–228.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/111-zniszczenie-baterii/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2770,11 +2529,9 @@ W ćwiczeniu może brać udział większa liczba harcerzy. Im ich więcej, tym w
 
 Przy chorągiewkach są bezstronni z białymi opaskami, którzy kontrolują czas pobytu czerwonych przy chorągiewce.
 
----
+112. W ciągłym czuciu z wrogiem
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 228–230.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/112-w-ciaglym-czuciu-z-wrogiem/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2808,11 +2565,9 @@ Kierownik powinien bardzo dokładnie określić drogę, rodzaj i czas czynności
 
 Potrzebni są bezstronni, którzy by pilnowali przestrzegania czasu każdej czynności.
 
----
+113. Napad na linię kolejową
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 230–234.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/113-napad-na-linie-kolejowa/
 
 Biali mają strzec linii kolejowej przed uszkodzeniem, czerwoni zaś ją zniszczyć — oto zadania obu partyj.
 
@@ -2838,11 +2593,9 @@ Droga powinna być kręta, ażeby jej nie można było łatwo przejrzeć. Jeszcz
 
 O ile zadanie białych w stosunku do czerwonych okazałoby się zbyt łatwe, można im rzecz utrudnić przez niezaznaczanie chorągiewkami miejsc, w których można przerwać linię kolejową. Wtedy wolno ją czerwonym zniszczyć w każdym punkcie.
 
----
+114. Wolni strzelcy
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 234–237.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/114-wolni-strzelcy/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2866,11 +2619,9 @@ Można również z góry oznaczyć czas trwania ćwiczenia, w którym biali musz
 
 Im więcej harcerzy bierze udział w ćwiczeniu, tym lepiej może się ono udać.
 
----
+115. Obrona wsi
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 237–239.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/115-obrona-wsi/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2906,11 +2657,9 @@ W ćwiczeniu tym może brać udział nawet bardzo duża liczba harcerzy. Jednako
 
 Czerwonym można ułatwić pierwszą część zadania przez wskazanie miejsca, skąd wyruszają biali. Ci jednak mogą dowolnie zmieniać kierunek marszu. Ćwiczenie zaczyna się z oddalenia kilku kilometrów o oznaczonym czasie.
 
----
+116. Obrona mostów
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 239–243.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/116-obrona-mostow/
 
 Gra oznaczona w książce gwiazdką: odpowiedniejsza dla starszych harcerzy.
 
@@ -2920,11 +2669,9 @@ Sposób przeprowadzenia ćwiczenia i prawidła — takie same jak przy poprzedni
 
 Długość bronionej linii i ilość mostów należy dostosować do liczby ćwiczących. Na drugą stronę «rzeki» przechodzić nie wolno.
 
----
+117. Bieg harcerski
 
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 243–244.
-
-Transkrypcja OCR — wersja beta. Tekst zachowuje pisownię wydania z 1946 roku. Jeżeli zauważysz błąd rozpoznania, użyj odsyłacza „Edytuj stronę” na dole.
+Strona gry: https://jfpio.github.io/harcerz-w-polu/gry/wiekszy-zespol/117-bieg-harcerski/
 
 Stosunkowo nową i dobrze pomyślaną grą w terenie jest tzw. bieg harcerski. Na czym polega? Oto wzdłuż pewnego szlaku w terenie idzie zastęp harcerski (albo grupki po 2—3 harcerzy) i na oznaczonych z góry miejskach ma wykonać pewne zadania. A zadania te są z różnych dziedzin umiejętności czy czynności harcerskich, czy z terenoznawstwa, czy przyrodo- lub krajoznawstwa, mogą dotyczyć techniki harcerskiej, jak pionierki, prac obozowych, łączności, samarytaństwa itp., mogą być wyrazem etyki harcerskiej czy społecznego nastawienia, jak zbiorowy dobry uczynek itd. Inaczej mówiąc, bieg harcerski jest poniekąd sprawdzianem wiadomości i technicznego wyrobienia harcerzy. Ale nie tylko to. Jest także sprawdzianem i kontrolą zżycia się zastępu, umiejętności organizowania pracy, inicjatywy, pomysłowości i zaradczości. Dlatego też bieg harcerski, dobrze złożony i dobrze przeprowadzony może być doskonałą próbą na stopień młodzika, wywiadowcy czy ćwika.
 
@@ -2965,7 +2712,3 @@ itd.
 Od jednej przeszkody do drugiej zdąża jeden zastęp za drugim, aż wszyscy przyjdą do ostatniej. Tam zbiórka o oznaczonej godzinie. Sędziowie oddają kartki z ocenami, gdzie oddzielne rubryki podają, co i jak miało być oceniane, oraz skalę oceny (1—2—3—4). Wyniki sumuje się, wychodzi z nich zastęp zwycięski.
 
 Biegi harcerskie cieszą się wielkim wzięciem a to z powodu wielkiej rozmaitości ćwiczeń, szeregu niespodzianek, emulacji między poszczególnymi grupami i tej ufności w siebie, że zadania, choćby i trudniejsze, potrafi się wykonać, bo wszystkie te przeszkody są ułożone właśnie na miarę sił zastępu.
-
----
-
-Źródło skanu: Polona / Biblioteka Narodowa, oznaczenie „Domena publiczna”. Zobacz skan — strony PDF 244–248.
